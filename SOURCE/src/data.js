@@ -4,7 +4,7 @@ const PLACES = [['Brisbane', -27.47, 153.03], ['Airport', -27.384, 153.117], ['R
   ['Bribie Island', -27.06, 153.16], ['Caloundra', -26.8, 153.13], ['Maroochydore', -26.66, 153.09], ['Tangalooma', -27.18, 153.37], ['Gold Coast', -28.0, 153.43]];
 const DATA = {
   adsb: { title: 'ADS-B aircraft', sub: '1090 MHz', gain: 49, map: 9, keep: 180e3, freqs: [],
-    hint: 'Use a short antenna (about 7 cm each side) near a window or outside. Click a row to centre on that aircraft. Some transponders never send a position. ~ marks a distance estimated from one message.' },
+    hint: 'Use a short antenna (about 7 cm each side) near a window or outside. Click a row to centre on that aircraft. Some transponders never send a position. Online lookup fetches the rego and type from adsbdb.com. ~ marks a distance estimated from one message. Icons show jet, larger propeller aircraft, light aircraft or helicopter; military ones have a yellow edge. An arrow means the type is not known. Colour shows height: orange below 5,000 ft, green below 20,000 ft, blue above.' },
   ais: { title: 'AIS ships', sub: '161.975 and 162.025 MHz', gain: 42, map: 10, keep: 1800e3, freqs: [],
     hint: 'Arrows: red cargo/tanker, blue passenger/fast, green pleasure/sail, teal fishing, orange working craft, purple not yet known. Orange diamond: buoy or beacon. Square: base station. Teal dot: weather. Red cross: emergency beacon. About 46 cm each side suits this band.' },
   aprs: { title: 'APRS amateur packet', sub: '', gain: 36, map: 9, keep: 7200e3, freqs: [[145.175, 'Australian APRS'], [439.1, 'VK4RSR Nambour UHF'], [145.825, 'ISS (during a pass)']],
@@ -94,14 +94,16 @@ class MiniMap {
       if (it.shape === 'square') g.rect(-6, -6, 12, 12);
       else if (it.shape === 'diamond') { g.moveTo(0, -8); g.lineTo(8, 0); g.lineTo(0, 8); g.lineTo(-8, 0); g.closePath(); }
       else if (it.shape === 'alert') g.arc(0, 0, 12, 0, 7);
+      else if (PLANES.NAMES[it.shape]) { PLANES.draw(g, it.shape, it.course, it.colour); g.beginPath(); }
       else if (it.shape === 'weather' || it.course === undefined) g.arc(0, 0, 6, 0, 7);
       else { g.rotate(it.course * Math.PI / 180); g.moveTo(0, -10); g.lineTo(6, 8); g.lineTo(0, 4); g.lineTo(-6, 8); g.closePath(); }
-      g.fill(); g.stroke();
+      if (!PLANES.NAMES[it.shape]) { g.fill(); g.stroke(); }
       if (it.shape === 'alert') { g.lineWidth = 3; g.beginPath(); g.moveTo(-7, 0); g.lineTo(7, 0); g.moveTo(0, -7); g.lineTo(0, 7); g.stroke(); }
       g.restore();
       const tw = g.measureText(it.label).width;
-      g.fillStyle = 'rgba(255,255,255,.85)'; g.fillRect(x + 9, y - 8, tw + 6, 16);
-      g.fillStyle = '#111'; g.fillText(it.label, x + 12, y + 4);
+      g.fillStyle = 'rgba(255,255,255,.85)'; const dx = PLANES.NAMES[it.shape] ? 8 : 0;
+      g.fillRect(x + 9 + dx, y - 8, tw + 6, 16);
+      g.fillStyle = '#111'; g.fillText(it.label, x + 12 + dx, y + 4);
     }
     g.fillStyle = 'rgba(255,255,255,.85)'; g.fillRect(w - 196, h - 18, 196, 18);
     g.fillStyle = '#111'; g.fillText('© OpenStreetMap contributors', w - 190, h - 5);
@@ -128,7 +130,7 @@ table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:3px 8px;
 th{position:sticky;top:0;background:var(--panel2);color:var(--a2)}tr[data-k]{cursor:pointer}td.wrap{white-space:pre-wrap;word-break:break-word;font-family:Consolas,monospace}
 figure{display:inline-block;margin:8px;vertical-align:top}figure canvas{display:block;width:min(640px,94vw);height:auto;background:#000;border:1px solid var(--line)}figcaption{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:4px 0}</style>
 <header><h1>${t.title}</h1><span>${t.sub}</span><span id="tune"></span><label>Gain <select id="gain"></select></label>
-<button id="run"></button>${t.map ? '<button id="in">+</button><button id="out">−</button><button id="home">Home</button>' : ''}
+${type === 'adsb' ? '<label title="Sends each aircraft\'s address to adsbdb.com to get its registration and type"><input type="checkbox" id="online" style="width:auto"> Online lookup</label>' : ''}<button id="run"></button>${t.map ? '<button id="in">+</button><button id="out">−</button><button id="home">Home</button>' : ''}
 <button id="clear">Clear</button>${type === 'sstv' ? '' : '<button id="save">Save CSV</button>'}<span id="status"></span></header><p id="hint">${t.hint}</p>
 ${t.map ? '<canvas id="map"></canvas>' : ''}<div id="rows"></div>`);
   d.close();
@@ -148,6 +150,7 @@ ${t.map ? '<canvas id="map"></canvas>' : ''}<div id="rows"></div>`);
     const find = d.createElement('button'); find.textContent = 'Find'; find.id = 'find'; find.onclick = () => findSonde(w);
     $d('tune').append(inp, ' MHz ', find);
   }
+  if ($d('online')) { $d('online').checked = store.get('online_adsb', true); $d('online').onchange = e => { store.set('online_adsb', e.target.checked); w.dirty = true; }; }
   $d('run').onclick = () => isLive(type) ? leaveData() : enterData(type);
   $d('clear').onclick = () => { w.items.clear(); w.dirty = true; if (type === 'sstv') { $d('rows').textContent = ''; w.pic = null; } };
   if ($d('save')) $d('save').onclick = () => saveCsv(w);
@@ -171,6 +174,7 @@ function openDecoder(type) {
     w = dataWins[type] = buildWindow(type, win);
   }
   w.win.focus();
+  if (type === 'adsb') PLANES.load(AIRCRAFT_DB).then(() => { w.dirty = true; }).catch(e => { w.note = 'aircraft register not loaded: ' + e.message; });
   enterData(type);
 }
 /* One dongle means one job at a time: the newest decoder takes over from the radio. */
@@ -255,7 +259,7 @@ function onData(m) {
   while (w.items.size > 1500) w.items.delete(w.items.keys().next().value);
 }
 const COLUMNS = {
-  adsb: [['Flight', x => x.flight], ['ICAO', x => x.icao], ['Altitude ft', x => num(x.alt)], ['Speed kt', x => num(x.speed)], ['Heading', x => num(x.course)], ['Climb ft/min', x => num(x.climb)], ['Squawk', x => x.squawk], ['km', x => x.lat === undefined ? 'no position' : (x.approx ? '~' : '') + num(km(x, HOME))], ['Msgs', x => x.msgs], ['Heard', x => clock(x.t)]],
+  adsb: [['Flight', x => x.flight], ['Rego', x => plane(x).reg], ['ICAO', x => x.icao], ['Type', x => planeText(x)], ['Altitude ft', x => num(x.alt)], ['Speed kt', x => num(x.speed)], ['Heading', x => num(x.course)], ['Climb ft/min', x => num(x.climb)], ['Squawk', x => x.squawk], ['km', x => x.lat === undefined ? 'no position' : (x.approx ? '~' : '') + num(km(x, HOME))], ['Msgs', x => x.msgs], ['Heard', x => clock(x.t)]],
   ais: [['Name', x => x.name], ['MMSI', x => x.mmsi], ['Kind', x => x.shipType || x.kind || (x.weather ? 'Weather station' : x.text ? 'Safety message' : x.other ? 'Message type ' + x.other : '')], ['Status', x => x.status], ['Speed kt', x => num(x.speed, 1)], ['Course', x => num(x.course)], ['Destination', x => x.destination], ['Report', x => [x.text && '⚠ ' + x.text, x.weather].filter(Boolean).join(' · '), 'wrap'], ['km', x => x.lat === undefined ? '' : num(km(x, HOME), 1)], ['Heard', x => clock(x.t)]],
   aprs: [['Time', x => clock(x.t)], ['From', x => x.from], ['Via', x => x.via], ['Message', x => x.info, 'wrap']],
   acars: [['Time', x => clock(x.t)], ['MHz', x => (x.freq / 1e6).toFixed(3)], ['Aircraft', x => x.reg], ['Flight', x => x.flight], ['Label', x => x.label], ['Text', x => x.text, 'wrap']],
@@ -263,6 +267,37 @@ const COLUMNS = {
   sensors: [['Sensor', x => x.model], ['ID', x => x.id], ['Channel', x => x.channel], ['Temperature °C', x => num(x.temperature, 1)], ['Humidity %', x => num(x.humidity)], ['Wind m/s', x => num(x.wind, 1)], ['Gust m/s', x => num(x.gust, 1)], ['Direction', x => num(x.direction)], ['Rain mm', x => num(x.rain, 1)], ['Pressure hPa', x => num(x.pressure, 1)], ['Battery', x => x.battery], ['Details', x => x.info, 'wrap'], ['Msgs', x => x.times], ['Heard', x => clock(x.t)]],
   sonde: [['Sonde', x => x.id], ['Frame', x => x.frame], ['Altitude m', x => num(x.alt)], ['Climb m/s', x => num(x.climb, 1)], ['Speed km/h', x => x.speed === undefined ? '' : num(x.speed * 3.6)], ['Latitude', x => num(x.lat, 5)], ['Longitude', x => num(x.lon, 5)], ['km', x => x.lat === undefined ? '' : num(km(x, HOME), 1)], ['Heard', x => clock(x.t)]],
 };
+/* Registration and type come from the online registry (adsbdb.com); the built-in register fills the
+   gaps and says which aircraft are military. Owner names are deliberately not kept. */
+const registry = { cache: store.get('registry', {}), queue: new Set(), busy: false, wait: 0, error: '' };
+const fresh = r => r && Date.now() - r.t < (r.reg ? 30 : 1) * 86400e3;
+async function registryStep() {
+  const hex = registry.queue.values().next().value;
+  if (!hex || registry.busy || Date.now() < registry.wait || !store.get('online_adsb', true)) return;
+  registry.busy = true;
+  try {
+    const res = await fetch('https://api.adsbdb.com/v0/aircraft/' + encodeURIComponent(hex), { signal: AbortSignal.timeout(8000) });
+    if (!res.ok && res.status !== 404) throw new Error('status ' + res.status);
+    const a = res.ok ? (await res.json()).response.aircraft : {};
+    registry.cache[hex] = { t: Date.now(), reg: a.registration || '', code: a.icao_type || '', model: [a.manufacturer, a.type].filter(Boolean).join(' ') };
+    const keys = Object.keys(registry.cache);
+    if (keys.length > 3000) for (const k of keys.slice(0, keys.length - 3000)) delete registry.cache[k];
+    store.set('registry', registry.cache);
+    registry.queue.delete(hex); registry.error = '';
+    for (const w of Object.values(dataWins)) if (w.type === 'adsb') w.dirty = true;
+  } catch (e) { registry.wait = Date.now() + 60e3; registry.error = 'online lookup not reachable'; }
+  registry.busy = false;
+}
+function plane(x) {
+  const hex = x.icao, r = registry.cache[hex];
+  if (!fresh(r)) registry.queue.add(hex);
+  const local = PLANES.lookup(hex), known = r && PLANES.kind(r.code), info = known ? { ...local, ...known } : local;
+  return { reg: (r && r.reg) || PLANES.rego(hex), model: r ? r.model : '', type: info.type || (r && r.code) || '', shape: PLANES.shape(info, x.category) };
+}
+function planeText(x) {
+  const p = plane(x);
+  return [p.model || p.type, PLANES.NAMES[p.shape]].filter(Boolean).join(' · ');
+}
 /* AIS map symbols: arrows are vessels, other shapes are fixed stations and alerts. */
 function aisSymbol(x) {
   if (x.distress) return { shape: 'alert', colour: '#e00000' };
@@ -283,7 +318,7 @@ function renderData(force) {
     w.$d('run').textContent = live ? 'Pause' : 'Resume';
     const alerts = [...w.items.values()].filter(x => x.distress || x.text && /SART|MOB|EPIRB|MAYDAY|DISTRESS/i.test(x.text)).length;
     w.$d('status').textContent = waiting ? 'Waiting: press Start dongle in the main window' : !live ? 'Paused (the dongle is doing something else)' :
-      `${w.type === 'adsb' ? [...w.items.values()].filter(x => x.lat !== undefined).length + ' of ' + w.items.size + ' aircraft on the map · ' : ''}${alerts ? (w.type === 'dsc' ? '⚠ DISTRESS CALL HEARD - see the table · ' : '⚠ EMERGENCY BEACON OR DISTRESS TEXT HEARD - see the table · ') : ''}Listening · ${w.type === 'sstv' ? (w.pictures || 0) + ' pictures' + (w.pic ? ' · receiving one now' : '') : w.msgs + ' messages'} · ${w.type === 'adsb' ? 'strongest' : 'signal'} ${w.level > -99 ? w.level.toFixed(0) + ' dB' : '-'}${w.clip > 0.001 ? ' · OVERLOADED, lower the gain' : ''}${sdr && sdr.locked === false ? ' · TUNER NOT LOCKED on this frequency' : ''}${dropped ? ' · skipped ' + dropped : ''}${w.note ? ' · ' + w.note : ''}`;
+      `${w.type === 'adsb' ? [...w.items.values()].filter(x => x.lat !== undefined).length + ' of ' + w.items.size + ' aircraft on the map · ' : ''}${alerts ? (w.type === 'dsc' ? '⚠ DISTRESS CALL HEARD - see the table · ' : '⚠ EMERGENCY BEACON OR DISTRESS TEXT HEARD - see the table · ') : ''}Listening · ${w.type === 'sstv' ? (w.pictures || 0) + ' pictures' + (w.pic ? ' · receiving one now' : '') : w.msgs + ' messages'} · ${w.type === 'adsb' ? 'strongest' : 'signal'} ${w.level > -99 ? w.level.toFixed(0) + ' dB' : '-'}${w.clip > 0.001 ? ' · OVERLOADED, lower the gain' : ''}${sdr && sdr.locked === false ? ' · TUNER NOT LOCKED on this frequency' : ''}${dropped ? ' · skipped ' + dropped : ''}${w.note ? ' · ' + w.note : ''}${w.type === 'adsb' && registry.error ? ' · ' + registry.error : ''}`;
     const now = Date.now();
     for (const [k, x] of w.items) if (now - x.t > w.t.keep) { w.items.delete(k); w.dirty = true; }
     if (w.type === 'sstv' || !w.dirty && !force) continue;
@@ -295,8 +330,8 @@ function renderData(force) {
     w.map.items = [...w.items].filter(([k, x]) => x.lat !== undefined && (w.type !== 'aprs' || k.startsWith('p:'))).map(([, x]) => ({
       lat: x.lat, lon: x.lon, track: x.track, course: w.type === 'sonde' ? undefined : x.course,
       colour: w.type === 'adsb' ? (x.alt < 5000 ? '#e8590c' : x.alt < 20000 ? '#2f9e44' : '#1c64d9') : '#d6336c',
-      label: w.type === 'adsb' ? `${x.flight || x.icao}${x.alt === undefined ? '' : ' ' + Math.round(x.alt / 100) * 100}` : w.type === 'ais' ? x.name || x.mmsi : w.type === 'sonde' ? `${x.id} ${Math.round(x.alt)} m` : w.type === 'dsc' ? x.casualty || x.from : x.object || x.from,
-      ...(w.type === 'ais' ? aisSymbol(x) : w.type === 'dsc' ? (x.distress ? { shape: 'alert', colour: '#e00000' } : {}) : {}),
+      label: w.type === 'adsb' ? `${x.flight || plane(x).reg || x.icao}${x.alt === undefined ? '' : ' ' + Math.round(x.alt / 100) * 100}` : w.type === 'ais' ? x.name || x.mmsi : w.type === 'sonde' ? `${x.id} ${Math.round(x.alt)} m` : w.type === 'dsc' ? x.casualty || x.from : x.object || x.from,
+      ...(w.type === 'adsb' ? { shape: plane(x).shape } : w.type === 'ais' ? aisSymbol(x) : w.type === 'dsc' ? (x.distress ? { shape: 'alert', colour: '#e00000' } : {}) : {}),
     }));
     w.map.draw();
   }
@@ -347,6 +382,7 @@ async function findSonde(w) {
 setInterval(() => {
   if (dataSes && (!dataWins[dataSes.type] || dataWins[dataSes.type].win.closed)) { delete dataWins[dataSes.type]; leaveData(); }
   renderData(false);
+  registryStep();
 }, 1000);
 addEventListener('beforeunload', () => Object.values(dataWins).forEach(w => w.win.close()));
 document.querySelectorAll('[data-dec]').forEach(b => b.onclick = () => openDecoder(b.dataset.dec));

@@ -564,6 +564,7 @@ const DEC = (() => {
       if (tc >= 1 && tc <= 4) {
         let s = ''; for (let i = 0; i < 8; i++) s += CALL[bits(8 + 6 * i, 6)];
         a.flight = s.trim();
+        a.category = 'DCBA'[tc - 1] + (me[0] & 7);
       } else if ((tc >= 9 && tc <= 18) || (tc >= 20 && tc <= 22)) {
         const alt = tc <= 18 ? altFt(bits(8, 12)) : null;
         if (alt !== null) a.alt = alt;
