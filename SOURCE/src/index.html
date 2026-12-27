@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BrisWave SDR</title>
+<style>
+:root{--bg:#06141f;--panel:#0c2233;--panel2:#12314a;--text:#e6f6ff;--dim:#8fb4c9;--a1:#22d3ee;--a2:#a3e635;--a3:#f472b6;--line:#1d4563}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--text);font:13px/1.4 "Segoe UI",system-ui,sans-serif;display:flex;flex-direction:column;overflow:hidden}
+button,select,input{font:inherit;color:var(--text);background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:5px 9px}
+button{cursor:pointer}
+button:hover{border-color:var(--a1)}
+button.on{background:var(--a1);color:var(--bg);border-color:var(--a1);font-weight:600}
+input[type=range]{padding:0;width:100%;accent-color:var(--a1);background:none;border:0}
+input[type=checkbox]{accent-color:var(--a2)}
+:focus-visible{outline:2px solid var(--a3);outline-offset:1px}
+header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px 14px;background:var(--panel);border-bottom:3px solid;border-image:linear-gradient(90deg,var(--a1),var(--a2),var(--a3)) 1}
+.logo{font-size:19px;font-weight:800;background:linear-gradient(90deg,var(--a1),var(--a2),var(--a3));-webkit-background-clip:text;background-clip:text;color:transparent}
+#freq{font:600 30px Consolas,"Cascadia Mono",monospace;letter-spacing:1px;color:var(--a2);display:flex;align-items:baseline;user-select:none}
+#freq span{cursor:ns-resize;padding:0 1px}
+#freq span:hover{background:var(--panel2);color:var(--a3)}
+#freq small{font-size:13px;color:var(--dim);margin-left:6px}
+#direct{width:120px}
+#meter{width:170px;height:14px;background:var(--panel2);border-radius:7px;overflow:hidden}
+#meterBar{height:100%;width:0;background:linear-gradient(90deg,var(--a1),var(--a2),var(--a3));background-size:170px 100%}
+
+#status{flex:1 1 120px;min-width:0;color:var(--dim);text-align:right}
+#status.err{color:var(--a3);font-weight:600}
+main{flex:1;display:flex;min-height:0}
+#scope{flex:1;display:flex;flex-direction:column;min-width:0}
+#spec{height:32%;width:100%;display:block;cursor:crosshair}
+#fall{flex:1;width:100%;min-height:0;display:block;cursor:crosshair}
+aside{width:380px;display:flex;flex-direction:column;background:var(--panel);border-left:1px solid var(--line);min-height:0}
+nav{display:flex}
+nav button{flex:1;border-radius:0;border-width:0 0 3px;background:var(--panel)}
+nav button.on{background:var(--panel2);color:var(--text);border-color:var(--a3)}
+section{display:none;padding:12px;overflow:auto;flex:1;min-height:0}
+section.on{display:block}
+.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.row>button{flex:1}
+label.f{display:block;margin-bottom:9px;color:var(--dim)}
+label.f b{float:right;color:var(--text);font-weight:600}
+h3{margin:14px 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--a1)}
+#cats button{flex:0 0 auto;border-radius:14px;padding:3px 10px}
+#search{width:100%;margin-bottom:6px}
+details{margin-bottom:5px;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+summary{cursor:pointer;padding:6px 9px;background:var(--panel2);font-weight:600;border-left:5px solid var(--c)}
+.m{display:grid;grid-template-columns:1fr auto auto;gap:8px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;padding:5px 9px}
+.m:hover{background:var(--panel2)}
+.m.sel{background:var(--panel2);box-shadow:inset 3px 0 var(--a2)}
+.m .fq{font-family:Consolas,monospace;color:var(--a2)}
+.m .md{color:var(--a3);font-size:11px;width:32px}
+.m .nt{grid-column:1/-1;color:var(--dim);font-size:11px}
+p,li{color:var(--dim)}
+p b,li b{color:var(--text)}
+a{color:var(--a1)}
+#now{border-radius:10px;padding:14px;background:linear-gradient(135deg,var(--panel2),var(--panel));border:2px solid var(--a1);box-shadow:0 0 18px -8px var(--a3);min-height:110px}
+#dabName{font-size:21px;font-weight:700;color:var(--a2)}
+#dabText{margin:6px 0;min-height:2.8em;color:var(--text)}
+#dabInfo{font-size:11px;color:var(--a3)}
+.m:disabled{opacity:.45;cursor:default}
+@media(max-width:800px){body{overflow:auto}main{flex-direction:column}#scope{height:420px;flex:none}aside{width:100%;min-height:500px}}
+#scope{position:relative}#prog{position:absolute;top:0;left:0;right:0;z-index:2;pointer-events:none;font-size:13px;background:color-mix(in srgb,var(--panel2) 85%,transparent);color:var(--text)}#prog div{padding-left:12px!important;padding-right:12px!important}#prog b{color:var(--a2)}#prog div{padding:2px 0;word-break:break-word}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">BrisWave SDR</div>
+  <button id="start">▶ Start dongle</button>
+  <button id="demo">Demo signals</button>
+  <div id="freq" title="Scroll or click a digit to tune"></div>
+  <input id="direct" placeholder="MHz + Enter" aria-label="Type a frequency in MHz">
+  <div><div id="meter"><div id="meterBar"></div></div><div id="meterText" style="color:var(--dim);font-size:11px">no signal</div></div>
+  <div id="status">Plug in the V3, then press Start dongle.</div>
+  <select id="theme" aria-label="Colour theme"></select>
+</header>
+<main>
+  <div id="scope"><div id="prog" aria-live="polite"></div>
+    <canvas id="spec"></canvas><canvas id="fall"></canvas></div>
+  <aside>
+    <nav><button data-t="radio" class="on">Radio</button><button data-t="mem">Memories</button><button data-t="dab">DAB+</button><button data-t="data">Data</button><button data-t="help">Help</button></nav>
+    <section id="radio" class="on">
+      <div class="row" id="modes"></div>
+      <div class="row"><button data-step="-1">◀ Down</button>
+        <select id="step" aria-label="Tuning step"></select><button data-step="1">Up ▶</button></div>
+      <label class="f">Volume <b id="volV"></b><input type="range" id="vol" min="0" max="100" value="60"></label>
+      <label class="f">Filter width <b id="bwV"></b><input type="range" id="bw"></label>
+      <label class="f">Squelch <b id="sqV"></b><input type="range" id="sq" min="-100" max="0" value="-100"></label>
+      <h3>Tuner</h3>
+      <label class="f">RF gain (above 24 MHz) <b id="gainV"></b><input type="range" id="gain" min="-1" max="49" value="-1"></label>
+      <div class="row">
+        <label><input type="checkbox" id="stereo" checked> FM stereo</label>
+        <label><input type="checkbox" id="agc"> RTL AGC (helps weak HF)</label>
+        <label><input type="checkbox" id="bias"> Bias tee 4.5 V</label>
+      </div>
+      <div class="row"><label>PPM <input type="number" id="ppm" value="0" style="width:64px"></label>
+        <label>Span <select id="rate"><option value="1024000">1.024 MHz</option><option value="2048000">2.048 MHz</option></select></label></div>
+      <h3>Display</h3>
+      <label class="f">Zoom <b id="zoomV"></b><input type="range" id="zoom" min="0" max="5" value="0"></label>
+      <label class="f">Waterfall brightness <b id="brV"></b><input type="range" id="bright" min="-30" max="30" value="0"></label>
+      <div class="row"><button id="rec">● Record audio</button><button id="save">＋ Save to My memories</button></div>
+    </section>
+    <section id="mem">
+      <div class="row" id="cats"></div>
+      <input id="search" placeholder="Search name or frequency" aria-label="Search memories">
+      <div class="row"><button id="scan">Scan open group</button><button id="exp">Export mine</button><button id="imp">Import</button><input type="file" id="impFile" accept=".json" hidden></div>
+      <div id="list"></div>
+    </section>
+    <section id="dab">
+      <div class="row" id="dabQuick"></div>
+      <div class="row"><select id="dabBlock" aria-label="DAB block"></select><button id="dabScan">Scan all blocks</button></div>
+      <div id="now"><img id="dabSlide" alt="Station slideshow picture" hidden style="width:100%;max-width:320px;display:block;margin:0 auto 6px;border-radius:6px"><div id="dabName"></div><div id="dabText"></div><div id="dabInfo"></div></div>
+      <p id="dabState"></p>
+      <p id="dabDiag" style="font-size:11px"></p>
+      <label class="f">RF gain <b id="dabGainV"></b><input type="range" id="dabGain" min="-1" max="49" value="-1"></label>
+      <div class="row"><button id="dabBest">Find best gain for this block</button></div>
+      <div id="dabServices"></div>
+      <h3>Another decoder</h3>
+      <div class="row"><button id="external">Release dongle and open AbracaDABra</button></div>
+    </section>
+    <section id="data">
+      <h3>Decoders</h3>
+      <p>Each opens in its own window. The dongle does one job at a time, so the radio pauses while a decoder runs.</p>
+      <div class="row"><button data-dec="adsb">✈ ADS-B aircraft map</button></div>
+      <div class="row"><button data-dec="ais">⚓ AIS ship map</button></div>
+      <div class="row"><button data-dec="aprs">📡 APRS amateur map</button></div>
+      <div class="row"><button data-dec="acars">✉ ACARS airline messages</button></div>
+      <div class="row"><button data-dec="sonde">🎈 Weather balloon map</button></div>
+      <div class="row"><button data-dec="dsc">🆘 Marine DSC calls</button></div>
+      <div class="row"><button data-dec="sensors">🌡 433 MHz sensors</button></div>
+      <div class="row"><button data-dec="sstv">🖼 SSTV pictures (ISS)</button></div>
+      <p>Maps need an internet connection. Everything else works offline.</p>
+    </section>
+    <section id="help">
+      <h3>First run</h3>
+      <ol><li>Install the WinUSB driver once with <b>Zadig</b> (zadig.akeo.ie): Options, List All Devices, choose <b>Bulk-In, Interface (Interface 0)</b>, install <b>WinUSB</b>.</li>
+      <li>Close other SDR programs, press <b>Start dongle</b> and pick the device.</li></ol>
+      <h3>Tuning</h3>
+      <ul><li>Click the spectrum or waterfall to tune. Mouse wheel over them steps the frequency.</li>
+      <li>Scroll or click a digit of the big readout. Or type MHz and press Enter (add k for kHz).</li></ul>
+      <h3>Data decoders</h3>
+      <ul><li>Open them from the Data tab. ADS-B (1090 MHz) wants a short antenna with a clear view; AIS and APRS suit about 45 to 50 cm each side.</li>
+      <li>Nothing showing? Try a different gain in the decoder window.</li></ul>
+      <h3>Shown while you listen</h3>
+      <ul><li>WFM stations that send RDS show their name and text above the spectrum.</li>
+      <li>On NFM, CTCSS and DCS squelch tones, UHF CB selcall and DTMF digits show there too.</li>
+      <li>DAB+ stations that send pictures show them on the DAB+ tab.</li></ul>
+      <h3>What to expect</h3>
+      <ul><li>Below 24 MHz the V3 uses direct sampling. HF needs a long wire; the stock whip hears little. Strong local AM can cause ghost signals.</li>
+      <li>Queensland police, ambulance and fire use digital radio (police encrypted). This app cannot receive it.</li>
+      <li>Frequencies change. Check anything important against ACMA or Airservices. Never rely on this app for safety.</li></ul>
+      <h3>Sources for the memories</h3>
+      <ul id="sources"></ul>
+    </section>
+  </aside>
+</main>
+<script id="core">/*@@RTL@@*/</script>
+<script id="dsp" type="text/js-worker">/*@@DSP@@*/</script>
+<script>const MEMORY_FILES = /*@@MEM@@*/;</script>
+<script>/*@@APP@@*/</script>
+</body>
+</html>
