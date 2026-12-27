@@ -16,6 +16,10 @@ RUN
   Press "Start dongle" and choose the RTL-SDR in the list.
   "Demo signals" lets you try the controls with no dongle.
 
+The ADS-B window looks up registration and type at adsbdb.com (untick Online lookup
+  to stop). Types, and Australian registrations, built in as a fallback come from the Mictronics aircraft database, via
+  github.com/wiedehopf/tar1090-db.
+
 WHILE YOU LISTEN
   WFM shows RDS station names and text. NFM shows CTCSS and DCS tones, UHF CB
   selcall and DTMF. DAB+ shows pictures when a station sends them.
