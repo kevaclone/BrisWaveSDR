@@ -1,0 +1,1203 @@
+{
+ "sources": [
+  {
+   "title": "ACMA MF and VHF radio by area served, July 2026",
+   "url": "https://www.acma.gov.au/sites/default/files/2026-07/5%20MF%20%26%20VHF%20Radio%20by%20Area%20Served.pdf"
+  },
+  {
+   "title": "ACMA community radio licences",
+   "url": "https://www.acma.gov.au/sites/default/files/2026-11/lic035_community_radio_broadcasting_licences.pdf"
+  },
+  {
+   "title": "Digital radio in Australia",
+   "url": "https://en.wikipedia.org/wiki/Digital_radio_in_Australia"
+  },
+  {
+   "title": "Gold Coast station listing",
+   "url": "https://liveradioau.com/radio/qld/gold-coast/"
+  },
+  {
+   "title": "ABC/SBS Gold Coast DAB+ launch",
+   "url": "https://www.abc.net.au/about/media-centre/press-releases/abc-and-sbs-bring-digital-radio-dab-services-to-the-gold-coast/103886204"
+  },
+  {
+   "title": "4BH",
+   "url": "https://en.wikipedia.org/wiki/4BH"
+  }
+ ],
+ "groups": [
+  {
+   "tab": "Broadcast",
+   "group": "Brisbane AM",
+   "items": [
+    {
+     "n": "ABC Radio Brisbane (4QR)",
+     "f": 0.612,
+     "m": "AM",
+     "note": ""
+    },
+    {
+     "n": "SENQ 693 (4KQ)",
+     "f": 0.693,
+     "m": "AM",
+     "note": ""
+    },
+    {
+     "n": "ABC Radio National (4RN)",
+     "f": 0.792,
+     "m": "AM",
+     "note": ""
+    },
+    {
+     "n": "4BC News Talk",
+     "f": 0.882,
+     "m": "AM",
+     "note": "On 882 since Oct 2021"
+    },
+    {
+     "n": "ABC NewsRadio (4PB)",
+     "f": 0.936,
+     "m": "AM",
+     "note": ""
+    },
+    {
+     "n": "4TAB Racing Radio",
+     "f": 1.008,
+     "m": "AM",
+     "note": ""
+    },
+    {
+     "n": "SEN Track (HPON narrowcast)",
+     "f": 1.053,
+     "m": "AM",
+     "note": ""
+    },
+    {
+     "n": "4BH",
+     "f": 1.116,
+     "m": "AM",
+     "note": "On 1116 since Oct 2021"
+    },
+    {
+     "n": "Switch 1197 (community)",
+     "f": 1.197,
+     "m": "AM",
+     "note": ""
+    },
+    {
+     "n": "Reading Radio (4RPH)",
+     "f": 1.296,
+     "m": "AM",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "tab": "Broadcast",
+   "group": "Brisbane FM",
+   "items": [
+    {
+     "n": "SBS Radio (4SBSFM)",
+     "f": 93.3,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "River 94.9 (Ipswich)",
+     "f": 94.9,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "Rise 96.5 (community)",
+     "f": 96.5,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "KIIS 97.3",
+     "f": 97.3,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "4EB Global (ethnic community)",
+     "f": 98.1,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "98.9 FM (4AAA, Indigenous community)",
+     "f": 98.9,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "Bridge FM 99.7 (Redcliffe)",
+     "f": 99.7,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "Bay FM (Wynnum / Redlands)",
+     "f": 100.3,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "101FM Logan (4CBL)",
+     "f": 101.1,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "Caboolture Community FM",
+     "f": 101.5,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "4ZZZ",
+     "f": 102.1,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "4MBS Classic FM",
+     "f": 103.7,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "Triple M Brisbane",
+     "f": 104.5,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "B105",
+     "f": 105.3,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "ABC Classic",
+     "f": 106.1,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "Nova 106.9",
+     "f": 106.9,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "triple j",
+     "f": 107.7,
+     "m": "WFM",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "tab": "Broadcast",
+   "group": "Gold Coast FM",
+   "items": [
+    {
+     "n": "ABC Classic",
+     "f": 88.5,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "4CRB (community)",
+     "f": 89.3,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "ABC Radio National",
+     "f": 90.1,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "Sea FM",
+     "f": 90.9,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "ABC Gold Coast",
+     "f": 91.7,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "Triple M Gold Coast (4GLD)",
+     "f": 92.5,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "94.1FM",
+     "f": 94.1,
+     "m": "WFM",
+     "note": "Listing site only; not confirmed in ACMA area list"
+    },
+    {
+     "n": "ABC NewsRadio",
+     "f": 95.7,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "triple j",
+     "f": 97.7,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "Rebel FM",
+     "f": 99.4,
+     "m": "WFM",
+     "note": "Listing site only; not confirmed in ACMA area list"
+    },
+    {
+     "n": "The Breeze",
+     "f": 100.6,
+     "m": "WFM",
+     "note": "Listing site only; not confirmed in ACMA area list"
+    },
+    {
+     "n": "Hot Tomato",
+     "f": 102.9,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "Radio Metro",
+     "f": 105.7,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "Juice 107.3",
+     "f": 107.3,
+     "m": "WFM",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "tab": "Broadcast",
+   "group": "Gold Coast AM",
+   "items": [
+    {
+     "n": "ABC Radio Brisbane",
+     "f": 0.612,
+     "m": "AM",
+     "note": "Brisbane transmitter; reception varies"
+    },
+    {
+     "n": "SENQ 693",
+     "f": 0.693,
+     "m": "AM",
+     "note": "Brisbane transmitter"
+    },
+    {
+     "n": "ABC Radio National",
+     "f": 0.792,
+     "m": "AM",
+     "note": "Brisbane transmitter"
+    },
+    {
+     "n": "4BC News Talk",
+     "f": 0.882,
+     "m": "AM",
+     "note": "Brisbane transmitter"
+    },
+    {
+     "n": "ABC NewsRadio",
+     "f": 0.936,
+     "m": "AM",
+     "note": "Brisbane transmitter"
+    },
+    {
+     "n": "4TAB Racing Radio",
+     "f": 1.008,
+     "m": "AM",
+     "note": "Brisbane transmitter"
+    },
+    {
+     "n": "4BH",
+     "f": 1.116,
+     "m": "AM",
+     "note": "Brisbane transmitter"
+    }
+   ]
+  },
+  {
+   "tab": "Broadcast",
+   "group": "Sunshine Coast FM",
+   "items": [
+    {
+     "n": "ABC Classic",
+     "f": 88.7,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "triple j",
+     "f": 89.5,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "ABC Sunshine Coast",
+     "f": 90.3,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "Hot 91.1",
+     "f": 91.1,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "Sea FM",
+     "f": 91.9,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "Mix FM",
+     "f": 92.7,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "ABC NewsRadio",
+     "f": 94.5,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "Zinc 96.1",
+     "f": 96.1,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "Hot FM (Noosa)",
+     "f": 97.9,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "Retransmission 4NNN (Noosa)",
+     "f": 100.5,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "Noosa Community Radio",
+     "f": 101.3,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "Sea FM (Noosa)",
+     "f": 102.5,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "Mix FM (Noosa)",
+     "f": 103.3,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "Sunshine FM",
+     "f": 104.9,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "Rhema FM (community)",
+     "f": 106.5,
+     "m": "WFM",
+     "note": ""
+    },
+    {
+     "n": "4GY licence (Noosa)",
+     "f": 107.1,
+     "m": "WFM",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "tab": "Broadcast",
+   "group": "Sunshine Coast AM",
+   "items": [
+    {
+     "n": "ABC Radio Brisbane",
+     "f": 0.612,
+     "m": "AM",
+     "note": "Brisbane transmitter"
+    },
+    {
+     "n": "ABC Radio National",
+     "f": 0.792,
+     "m": "AM",
+     "note": "Brisbane transmitter"
+    },
+    {
+     "n": "SENQ 693",
+     "f": 0.693,
+     "m": "AM",
+     "note": "Brisbane transmitter"
+    },
+    {
+     "n": "4BC News Talk",
+     "f": 0.882,
+     "m": "AM",
+     "note": "Brisbane transmitter"
+    },
+    {
+     "n": "4BH",
+     "f": 1.116,
+     "m": "AM",
+     "note": "Brisbane transmitter"
+    }
+   ]
+  },
+  {
+   "tab": "DAB+",
+   "group": "Brisbane DAB+ 9A",
+   "items": [
+    {
+     "n": "Nova 106.9",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "Nova Throwbacks",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "Smooth FM",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "The Rock",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "Coles Radio",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "News24 Radio",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "Radio TAB",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "4TAB 2",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "4TAB 4",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "KIIS 97.3",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "CADA",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "KIIS 90s",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "Chemist Warehouse Remix",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "GOLD Brisbane",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "Gold 80s",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "iHeartCountry",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "TikTok Trending",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "Elf Radio",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "Vision Christian Radio",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "SEN Fanatic",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "Triple M 80s",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "Triple M Classic Rock",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "Heart Hits",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "90s Soft Pop",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "Global (4EB)",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "96.5 Inspire",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    },
+    {
+     "n": "Reading Radio",
+     "f": 202.928,
+     "m": "DAB",
+     "ch": "9A",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "tab": "DAB+",
+   "group": "Brisbane DAB+ 9B",
+   "items": [
+    {
+     "n": "B105",
+     "f": 204.64,
+     "m": "DAB",
+     "ch": "9B",
+     "note": ""
+    },
+    {
+     "n": "Triple M",
+     "f": 204.64,
+     "m": "DAB",
+     "ch": "9B",
+     "note": ""
+    },
+    {
+     "n": "Triple M Country",
+     "f": 204.64,
+     "m": "DAB",
+     "ch": "9B",
+     "note": ""
+    },
+    {
+     "n": "Triple M 90s",
+     "f": 204.64,
+     "m": "DAB",
+     "ch": "9B",
+     "note": ""
+    },
+    {
+     "n": "Triple M 2000s",
+     "f": 204.64,
+     "m": "DAB",
+     "ch": "9B",
+     "note": ""
+    },
+    {
+     "n": "Oldskool 80s",
+     "f": 204.64,
+     "m": "DAB",
+     "ch": "9B",
+     "note": ""
+    },
+    {
+     "n": "Oldskool 90s",
+     "f": 204.64,
+     "m": "DAB",
+     "ch": "9B",
+     "note": ""
+    },
+    {
+     "n": "RnB Fridays",
+     "f": 204.64,
+     "m": "DAB",
+     "ch": "9B",
+     "note": ""
+    },
+    {
+     "n": "Dance Hits",
+     "f": 204.64,
+     "m": "DAB",
+     "ch": "9B",
+     "note": ""
+    },
+    {
+     "n": "Blender Beats",
+     "f": 204.64,
+     "m": "DAB",
+     "ch": "9B",
+     "note": ""
+    },
+    {
+     "n": "Heart",
+     "f": 204.64,
+     "m": "DAB",
+     "ch": "9B",
+     "note": ""
+    },
+    {
+     "n": "Pop UK",
+     "f": 204.64,
+     "m": "DAB",
+     "ch": "9B",
+     "note": ""
+    },
+    {
+     "n": "4BC",
+     "f": 204.64,
+     "m": "DAB",
+     "ch": "9B",
+     "note": ""
+    },
+    {
+     "n": "4BH",
+     "f": 204.64,
+     "m": "DAB",
+     "ch": "9B",
+     "note": ""
+    },
+    {
+     "n": "NTS",
+     "f": 204.64,
+     "m": "DAB",
+     "ch": "9B",
+     "note": ""
+    },
+    {
+     "n": "SENQ 693",
+     "f": 204.64,
+     "m": "DAB",
+     "ch": "9B",
+     "note": ""
+    },
+    {
+     "n": "SEN Track",
+     "f": 204.64,
+     "m": "DAB",
+     "ch": "9B",
+     "note": ""
+    },
+    {
+     "n": "SEN Melbourne",
+     "f": 204.64,
+     "m": "DAB",
+     "ch": "9B",
+     "note": ""
+    },
+    {
+     "n": "Bunnings Tradio",
+     "f": 204.64,
+     "m": "DAB",
+     "ch": "9B",
+     "note": ""
+    },
+    {
+     "n": "Zed Digital",
+     "f": 204.64,
+     "m": "DAB",
+     "ch": "9B",
+     "note": ""
+    },
+    {
+     "n": "Switch 1197",
+     "f": 204.64,
+     "m": "DAB",
+     "ch": "9B",
+     "note": ""
+    },
+    {
+     "n": "4MBS Light",
+     "f": 204.64,
+     "m": "DAB",
+     "ch": "9B",
+     "note": ""
+    },
+    {
+     "n": "4ZZZ",
+     "f": 204.64,
+     "m": "DAB",
+     "ch": "9B",
+     "note": ""
+    },
+    {
+     "n": "Rise 96.5",
+     "f": 204.64,
+     "m": "DAB",
+     "ch": "9B",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "tab": "DAB+",
+   "group": "Brisbane DAB+ 9C (ABC and SBS)",
+   "items": [
+    {
+     "n": "ABC Radio Brisbane",
+     "f": 206.352,
+     "m": "DAB",
+     "ch": "9C",
+     "note": ""
+    },
+    {
+     "n": "ABC Radio National",
+     "f": 206.352,
+     "m": "DAB",
+     "ch": "9C",
+     "note": ""
+    },
+    {
+     "n": "ABC NewsRadio",
+     "f": 206.352,
+     "m": "DAB",
+     "ch": "9C",
+     "note": ""
+    },
+    {
+     "n": "ABC Classic",
+     "f": 206.352,
+     "m": "DAB",
+     "ch": "9C",
+     "note": ""
+    },
+    {
+     "n": "triple j",
+     "f": 206.352,
+     "m": "DAB",
+     "ch": "9C",
+     "note": ""
+    },
+    {
+     "n": "Double J",
+     "f": 206.352,
+     "m": "DAB",
+     "ch": "9C",
+     "note": ""
+    },
+    {
+     "n": "triple j Unearthed",
+     "f": 206.352,
+     "m": "DAB",
+     "ch": "9C",
+     "note": ""
+    },
+    {
+     "n": "ABC Jazz",
+     "f": 206.352,
+     "m": "DAB",
+     "ch": "9C",
+     "note": ""
+    },
+    {
+     "n": "ABC Country",
+     "f": 206.352,
+     "m": "DAB",
+     "ch": "9C",
+     "note": ""
+    },
+    {
+     "n": "ABC Sport",
+     "f": 206.352,
+     "m": "DAB",
+     "ch": "9C",
+     "note": ""
+    },
+    {
+     "n": "ABC KIDS listen",
+     "f": 206.352,
+     "m": "DAB",
+     "ch": "9C",
+     "note": ""
+    },
+    {
+     "n": "SBS Radio 1",
+     "f": 206.352,
+     "m": "DAB",
+     "ch": "9C",
+     "note": ""
+    },
+    {
+     "n": "SBS Radio 2",
+     "f": 206.352,
+     "m": "DAB",
+     "ch": "9C",
+     "note": ""
+    },
+    {
+     "n": "SBS Radio 3",
+     "f": 206.352,
+     "m": "DAB",
+     "ch": "9C",
+     "note": ""
+    },
+    {
+     "n": "SBS Arabic24",
+     "f": 206.352,
+     "m": "DAB",
+     "ch": "9C",
+     "note": ""
+    },
+    {
+     "n": "SBS South Asian",
+     "f": 206.352,
+     "m": "DAB",
+     "ch": "9C",
+     "note": ""
+    },
+    {
+     "n": "SBS Chill",
+     "f": 206.352,
+     "m": "DAB",
+     "ch": "9C",
+     "note": ""
+    },
+    {
+     "n": "SBS PopAsia",
+     "f": 206.352,
+     "m": "DAB",
+     "ch": "9C",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "tab": "DAB+",
+   "group": "Gold Coast DAB+ 9D",
+   "items": [
+    {
+     "n": "Sea FM",
+     "f": 208.064,
+     "m": "DAB",
+     "ch": "9D",
+     "note": ""
+    },
+    {
+     "n": "Triple M Gold Coast",
+     "f": 208.064,
+     "m": "DAB",
+     "ch": "9D",
+     "note": ""
+    },
+    {
+     "n": "Triple M Classic Rock",
+     "f": 208.064,
+     "m": "DAB",
+     "ch": "9D",
+     "note": ""
+    },
+    {
+     "n": "Triple M 80s",
+     "f": 208.064,
+     "m": "DAB",
+     "ch": "9D",
+     "note": ""
+    },
+    {
+     "n": "Triple M 90s",
+     "f": 208.064,
+     "m": "DAB",
+     "ch": "9D",
+     "note": ""
+    },
+    {
+     "n": "Easy 80s Hits",
+     "f": 208.064,
+     "m": "DAB",
+     "ch": "9D",
+     "note": ""
+    },
+    {
+     "n": "Oldskool 90s Hits",
+     "f": 208.064,
+     "m": "DAB",
+     "ch": "9D",
+     "note": ""
+    },
+    {
+     "n": "RnB Fridays",
+     "f": 208.064,
+     "m": "DAB",
+     "ch": "9D",
+     "note": ""
+    },
+    {
+     "n": "Hot Tomato",
+     "f": 208.064,
+     "m": "DAB",
+     "ch": "9D",
+     "note": ""
+    },
+    {
+     "n": "Hot Tomato Gold",
+     "f": 208.064,
+     "m": "DAB",
+     "ch": "9D",
+     "note": ""
+    },
+    {
+     "n": "Hot Tomato Ripe",
+     "f": 208.064,
+     "m": "DAB",
+     "ch": "9D",
+     "note": ""
+    },
+    {
+     "n": "CADA",
+     "f": 208.064,
+     "m": "DAB",
+     "ch": "9D",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "tab": "DAB+",
+   "group": "Gold Coast DAB+ 8B (ABC and SBS)",
+   "items": [
+    {
+     "n": "ABC Gold Coast",
+     "f": 197.648,
+     "m": "DAB",
+     "ch": "8B",
+     "note": "Block 8B is from a listing site"
+    },
+    {
+     "n": "ABC Radio National",
+     "f": 197.648,
+     "m": "DAB",
+     "ch": "8B",
+     "note": "Block 8B is from a listing site"
+    },
+    {
+     "n": "ABC NewsRadio",
+     "f": 197.648,
+     "m": "DAB",
+     "ch": "8B",
+     "note": "Block 8B is from a listing site"
+    },
+    {
+     "n": "ABC Classic",
+     "f": 197.648,
+     "m": "DAB",
+     "ch": "8B",
+     "note": "Block 8B is from a listing site"
+    },
+    {
+     "n": "triple j",
+     "f": 197.648,
+     "m": "DAB",
+     "ch": "8B",
+     "note": "Block 8B is from a listing site"
+    },
+    {
+     "n": "Double J",
+     "f": 197.648,
+     "m": "DAB",
+     "ch": "8B",
+     "note": "Block 8B is from a listing site"
+    },
+    {
+     "n": "triple j Unearthed",
+     "f": 197.648,
+     "m": "DAB",
+     "ch": "8B",
+     "note": "Block 8B is from a listing site"
+    },
+    {
+     "n": "ABC Jazz",
+     "f": 197.648,
+     "m": "DAB",
+     "ch": "8B",
+     "note": "Block 8B is from a listing site"
+    },
+    {
+     "n": "ABC Country",
+     "f": 197.648,
+     "m": "DAB",
+     "ch": "8B",
+     "note": "Block 8B is from a listing site"
+    },
+    {
+     "n": "ABC Sport",
+     "f": 197.648,
+     "m": "DAB",
+     "ch": "8B",
+     "note": "Block 8B is from a listing site"
+    },
+    {
+     "n": "ABC KIDS listen",
+     "f": 197.648,
+     "m": "DAB",
+     "ch": "8B",
+     "note": "Block 8B is from a listing site"
+    },
+    {
+     "n": "SBS Radio 1",
+     "f": 197.648,
+     "m": "DAB",
+     "ch": "8B",
+     "note": "Block 8B is from a listing site"
+    },
+    {
+     "n": "SBS Radio 2",
+     "f": 197.648,
+     "m": "DAB",
+     "ch": "8B",
+     "note": "Block 8B is from a listing site"
+    },
+    {
+     "n": "SBS Radio 3",
+     "f": 197.648,
+     "m": "DAB",
+     "ch": "8B",
+     "note": "Block 8B is from a listing site"
+    },
+    {
+     "n": "SBS Arabic24",
+     "f": 197.648,
+     "m": "DAB",
+     "ch": "8B",
+     "note": "Block 8B is from a listing site"
+    },
+    {
+     "n": "SBS South Asian",
+     "f": 197.648,
+     "m": "DAB",
+     "ch": "8B",
+     "note": "Block 8B is from a listing site"
+    },
+    {
+     "n": "SBS Chill",
+     "f": 197.648,
+     "m": "DAB",
+     "ch": "8B",
+     "note": "Block 8B is from a listing site"
+    },
+    {
+     "n": "SBS PopAsia",
+     "f": 197.648,
+     "m": "DAB",
+     "ch": "8B",
+     "note": "Block 8B is from a listing site"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1566 @@
+{
+ "sources": [
+  {
+   "title": "Airservices ERSA FAC 2-12 (Jul 2026)",
+   "url": "https://www.airservicesaustralia.com/aip/pending/ersa/GUID_ersa-fac-2-12_09JUL2026.pdf"
+  },
+  {
+   "title": "ICAO-region HF frequency guidance (FAA, 2009)",
+   "url": "https://www.faa.gov/media/100481"
+  },
+  {
+   "title": "RadioReference MWARA",
+   "url": "https://wiki.radioreference.com/index.php/MWARA"
+  },
+  {
+   "title": "RadioReference VOLMET",
+   "url": "https://wiki.radioreference.com/index.php/VOLMET"
+  },
+  {
+   "title": "Monitor Post HF aero list",
+   "url": "https://monitor-post.blogspot.com/p/this-international-hf-aero-frequency.html"
+  },
+  {
+   "title": "VK5JH shortwave",
+   "url": "https://www.qsl.net/vk5jh/sw_radio.htm"
+  },
+  {
+   "title": "BoM HF marine radio",
+   "url": "https://www.bom.gov.au/marine/radio-sat/marine-weather-hf-radio.shtml"
+  },
+  {
+   "title": "NWS radiofax schedules",
+   "url": "https://www.weather.gov/media/marine/rfax.pdf"
+  },
+  {
+   "title": "NWS WWV/WWVH notice",
+   "url": "https://www.nws.noaa.gov/os/marine/wwv.htm"
+  },
+  {
+   "title": "LINZ Almanac 2026/27 radio",
+   "url": "https://www.linz.govt.nz/sites/default/files/2026-06/hydro_202627-almanac_ANTM-4C_pdf.pdf"
+  },
+  {
+   "title": "AMSA GMDSS handbook 2026",
+   "url": "https://www.amsa.gov.au/sites/default/files/2026-07/gmdss-handbook-2026.pdf"
+  },
+  {
+   "title": "Maritime Safety Queensland marine radios",
+   "url": "https://www.msq.qld.gov.au/Safety/Marine-radios"
+  },
+  {
+   "title": "VKS-737 frequencies",
+   "url": "https://vks737.radio/frequencies/"
+  },
+  {
+   "title": "VKS-737: RFDS Qld HF changes",
+   "url": "https://vks737.radio/?p=9726"
+  },
+  {
+   "title": "Outback-Guide RFDS list (2003)",
+   "url": "https://www.outback-guide.de/ozinfo/Comm/RFDS.htm"
+  },
+  {
+   "title": "Tecsun Shortwave Listener's Guide V16",
+   "url": "https://www.tecsunradios.com.au/store/wp-content/uploads/2026/06/V16.pdf"
+  },
+  {
+   "title": "Wikipedia HFGCS",
+   "url": "https://en.wikipedia.org/wiki/High_Frequency_Global_Communications_System"
+  },
+  {
+   "title": "WIA Australian Band Plan 2026",
+   "url": "https://www.wia.org.au/members/bandplans/data/documents/WIA%20Australian%20Band%20Plan%202026.pdf"
+  },
+  {
+   "title": "WIA Travellers Net",
+   "url": "https://www.wia.org.au/members/nets/travellers"
+  },
+  {
+   "title": "BDXC Pacific on shortwave",
+   "url": "https://www.bdxc.org.uk/pacific.pdf"
+  },
+  {
+   "title": "RNZ Pacific B26 (hobby)",
+   "url": "https://hqshortwaveradio.com/stations/rnz-pacific/"
+  }
+ ],
+ "groups": [
+  {
+   "tab": "HF",
+   "group": "HF ATC & VOLMET",
+   "items": [
+    {
+     "n": "Brisbane / Auckland / Nadi SP",
+     "f": 3.467,
+     "m": "USB",
+     "note": "South Pacific MWARA; also Tahiti, San Francisco"
+    },
+    {
+     "n": "Brisbane / Auckland / Nadi SP",
+     "f": 5.643,
+     "m": "USB",
+     "note": "South Pacific MWARA; also Tahiti, San Francisco"
+    },
+    {
+     "n": "Brisbane / Auckland / Nadi SP",
+     "f": 8.867,
+     "m": "USB",
+     "note": "South Pacific MWARA; also Tahiti, San Francisco"
+    },
+    {
+     "n": "Brisbane / Auckland / Nadi SP",
+     "f": 13.261,
+     "m": "USB",
+     "note": "South Pacific MWARA; also Tahiti, San Francisco"
+    },
+    {
+     "n": "Brisbane / Auckland / Nadi SP",
+     "f": 17.904,
+     "m": "USB",
+     "note": "South Pacific MWARA; also Tahiti, San Francisco"
+    },
+    {
+     "n": "Brisbane Radio SEA-3",
+     "f": 3.47,
+     "m": "USB",
+     "note": "SE Asia MWARA; with Jakarta, Singapore"
+    },
+    {
+     "n": "Brisbane Radio SEA-3",
+     "f": 6.556,
+     "m": "USB",
+     "note": "SE Asia MWARA; with Jakarta, Singapore"
+    },
+    {
+     "n": "Brisbane Radio SEA-3",
+     "f": 11.396,
+     "m": "USB",
+     "note": "SE Asia MWARA; with Jakarta, Singapore"
+    },
+    {
+     "n": "Brisbane Radio SEA-3",
+     "f": 13.318,
+     "m": "USB",
+     "note": "SE Asia MWARA; with Jakarta, Singapore"
+    },
+    {
+     "n": "Brisbane Radio SEA-3",
+     "f": 17.907,
+     "m": "USB",
+     "note": "SE Asia MWARA; with Jakarta, Singapore"
+    },
+    {
+     "n": "Brisbane Radio SEA-3 (6535)",
+     "f": 6.535,
+     "m": "USB",
+     "note": "Unverified: one hobby list only"
+    },
+    {
+     "n": "Brisbane Radio INO-1",
+     "f": 3.476,
+     "m": "USB",
+     "note": "Indian Ocean MWARA"
+    },
+    {
+     "n": "Brisbane Radio INO-1",
+     "f": 5.634,
+     "m": "USB",
+     "note": "Indian Ocean MWARA"
+    },
+    {
+     "n": "Brisbane Radio INO-1",
+     "f": 8.879,
+     "m": "USB",
+     "note": "Indian Ocean MWARA"
+    },
+    {
+     "n": "Brisbane Radio INO-1",
+     "f": 13.306,
+     "m": "USB",
+     "note": "Indian Ocean MWARA"
+    },
+    {
+     "n": "Brisbane Radio INO-1",
+     "f": 17.961,
+     "m": "USB",
+     "note": "Indian Ocean MWARA"
+    },
+    {
+     "n": "Central-West Pacific CWP-1/2",
+     "f": 2.998,
+     "m": "USB",
+     "note": "San Francisco, Tokyo, Manila"
+    },
+    {
+     "n": "Central-West Pacific CWP-1/2",
+     "f": 4.666,
+     "m": "USB",
+     "note": "San Francisco, Tokyo, Manila"
+    },
+    {
+     "n": "Central-West Pacific CWP-1/2",
+     "f": 6.532,
+     "m": "USB",
+     "note": "San Francisco, Tokyo, Manila"
+    },
+    {
+     "n": "Central-West Pacific CWP-1/2",
+     "f": 8.903,
+     "m": "USB",
+     "note": "San Francisco, Tokyo, Manila"
+    },
+    {
+     "n": "Central-West Pacific CWP-1/2",
+     "f": 11.384,
+     "m": "USB",
+     "note": "San Francisco, Tokyo, Manila"
+    },
+    {
+     "n": "Central-West Pacific CWP-1/2",
+     "f": 13.3,
+     "m": "USB",
+     "note": "San Francisco, Tokyo, Manila"
+    },
+    {
+     "n": "CWP-1",
+     "f": 3.455,
+     "m": "USB",
+     "note": "San Francisco, Tokyo, Manila"
+    },
+    {
+     "n": "CWP-2",
+     "f": 5.652,
+     "m": "USB",
+     "note": "San Francisco, Guam, Tokyo"
+    },
+    {
+     "n": "CWP-2",
+     "f": 8.87,
+     "m": "USB",
+     "note": "San Francisco, Guam, Tokyo"
+    },
+    {
+     "n": "CWP-2",
+     "f": 21.985,
+     "m": "USB",
+     "note": "San Francisco, Guam, Tokyo"
+    },
+    {
+     "n": "SEA-1",
+     "f": 5.67,
+     "m": "USB",
+     "note": "South Asia; fringe for Qld"
+    },
+    {
+     "n": "SEA-1",
+     "f": 10.066,
+     "m": "USB",
+     "note": "South Asia; fringe for Qld"
+    },
+    {
+     "n": "SEA-2",
+     "f": 5.649,
+     "m": "USB",
+     "note": "Bangkok, Jakarta, Singapore"
+    },
+    {
+     "n": "SEA-2",
+     "f": 5.655,
+     "m": "USB",
+     "note": "Bangkok, Jakarta, Singapore"
+    },
+    {
+     "n": "SEA-2",
+     "f": 8.942,
+     "m": "USB",
+     "note": "Bangkok, Jakarta, Singapore"
+    },
+    {
+     "n": "SEA-2",
+     "f": 13.309,
+     "m": "USB",
+     "note": "Bangkok, Jakarta, Singapore"
+    },
+    {
+     "n": "SEA-2",
+     "f": 3.485,
+     "m": "USB",
+     "note": "Bangkok, Jakarta, Singapore"
+    },
+    {
+     "n": "Nadi domestic (RDARA 9B)",
+     "f": 3.425,
+     "m": "USB",
+     "note": "Fiji FIR; 2009 ICAO-region data, may be dated"
+    },
+    {
+     "n": "Nadi domestic (RDARA 9B)",
+     "f": 6.553,
+     "m": "USB",
+     "note": "Fiji FIR; 2009 ICAO-region data, may be dated"
+    },
+    {
+     "n": "Nadi domestic (RDARA 9B)",
+     "f": 8.846,
+     "m": "USB",
+     "note": "Fiji FIR; 2009 ICAO-region data, may be dated"
+    },
+    {
+     "n": "Nadi domestic (RDARA 9B)",
+     "f": 11.339,
+     "m": "USB",
+     "note": "Fiji FIR; 2009 ICAO-region data, may be dated"
+    },
+    {
+     "n": "Aus domestic 14A South",
+     "f": 3.461,
+     "m": "USB",
+     "note": "Unverified: hobby lists; current use not confirmed in ERSA"
+    },
+    {
+     "n": "Aus domestic 14A / Flightwatch",
+     "f": 6.565,
+     "m": "USB",
+     "note": "Unverified: hobby lists; current use not confirmed in ERSA"
+    },
+    {
+     "n": "Aus domestic 14A South",
+     "f": 8.822,
+     "m": "USB",
+     "note": "Unverified: hobby lists; current use not confirmed in ERSA"
+    },
+    {
+     "n": "Aus domestic 14B/C North",
+     "f": 3.452,
+     "m": "USB",
+     "note": "Unverified: hobby lists; current use not confirmed in ERSA"
+    },
+    {
+     "n": "Aus domestic 14B North-East",
+     "f": 6.61,
+     "m": "USB",
+     "note": "Unverified: hobby lists; current use not confirmed in ERSA"
+    },
+    {
+     "n": "Aus domestic 14B Flightwatch",
+     "f": 8.831,
+     "m": "USB",
+     "note": "Unverified: hobby lists; current use not confirmed in ERSA"
+    },
+    {
+     "n": "Aus domestic 14C Brisbane",
+     "f": 6.541,
+     "m": "USB",
+     "note": "Unverified: hobby lists; current use not confirmed in ERSA"
+    },
+    {
+     "n": "Aus domestic 14C",
+     "f": 8.843,
+     "m": "USB",
+     "note": "Unverified: hobby lists; current use not confirmed in ERSA"
+    },
+    {
+     "n": "South Pacific LDOC / Auckland",
+     "f": 3.007,
+     "m": "USB",
+     "note": "Company (airline operations) channel"
+    },
+    {
+     "n": "South Pacific LDOC / Auckland",
+     "f": 6.637,
+     "m": "USB",
+     "note": "Company (airline operations) channel"
+    },
+    {
+     "n": "South Pacific LDOC / Auckland",
+     "f": 10.072,
+     "m": "USB",
+     "note": "Company (airline operations) channel"
+    },
+    {
+     "n": "South Pacific LDOC / Auckland",
+     "f": 17.94,
+     "m": "USB",
+     "note": "Company (airline operations) channel"
+    },
+    {
+     "n": "South Pacific LDOC / Auckland",
+     "f": 13.339,
+     "m": "USB",
+     "note": "Unverified: sources differ (13333 / 13339)"
+    },
+    {
+     "n": "VOLMET Brisbane / SE Asia",
+     "f": 6.676,
+     "m": "USB",
+     "note": "Shared with Bangkok, Singapore, Kolkata; time slots"
+    },
+    {
+     "n": "VOLMET Brisbane / SE Asia",
+     "f": 11.387,
+     "m": "USB",
+     "note": "Shared with Bangkok, Singapore, Kolkata; time slots"
+    },
+    {
+     "n": "VOLMET Pacific (Auckland etc)",
+     "f": 6.679,
+     "m": "USB",
+     "note": "Auckland, Honolulu, Tokyo, Hong Kong; time slots"
+    },
+    {
+     "n": "VOLMET Pacific (Auckland etc)",
+     "f": 8.828,
+     "m": "USB",
+     "note": "Auckland, Honolulu, Tokyo, Hong Kong; time slots"
+    },
+    {
+     "n": "VOLMET Pacific (Auckland etc)",
+     "f": 13.282,
+     "m": "USB",
+     "note": "Auckland, Honolulu, Tokyo, Hong Kong; time slots"
+    },
+    {
+     "n": "VOLMET Pacific (Honolulu etc)",
+     "f": 2.863,
+     "m": "USB",
+     "note": "Night frequency"
+    },
+    {
+     "n": "VOLMET Bangkok",
+     "f": 2.965,
+     "m": "USB",
+     "note": ""
+    },
+    {
+     "n": "VOLMET China",
+     "f": 3.458,
+     "m": "USB",
+     "note": "Beijing / Guangzhou"
+    },
+    {
+     "n": "VOLMET China",
+     "f": 5.673,
+     "m": "USB",
+     "note": "Beijing / Guangzhou"
+    },
+    {
+     "n": "VOLMET China",
+     "f": 8.849,
+     "m": "USB",
+     "note": "Beijing / Guangzhou"
+    },
+    {
+     "n": "VOLMET China",
+     "f": 13.285,
+     "m": "USB",
+     "note": "Beijing / Guangzhou"
+    }
+   ]
+  },
+  {
+   "tab": "HF",
+   "group": "HF Military",
+   "items": [
+    {
+     "n": "ADF MHFCS Canberra VCN1",
+     "f": 22.868,
+     "m": "USB",
+     "note": "ERSA (Jul 2026) dial frequency"
+    },
+    {
+     "n": "ADF MHFCS Canberra VCN2",
+     "f": 5.878,
+     "m": "USB",
+     "note": "ERSA (Jul 2026) dial frequency"
+    },
+    {
+     "n": "ADF MHFCS Canberra VCN3",
+     "f": 9.047,
+     "m": "USB",
+     "note": "ERSA (Jul 2026) dial frequency"
+    },
+    {
+     "n": "ADF MHFCS Canberra VCN4",
+     "f": 15.962,
+     "m": "USB",
+     "note": "ERSA (Jul 2026) dial frequency"
+    },
+    {
+     "n": "ADF MHFCS Canberra VCN5",
+     "f": 12.172,
+     "m": "USB",
+     "note": "ERSA (Jul 2026) dial frequency"
+    },
+    {
+     "n": "ADF military distress",
+     "f": 5.696,
+     "m": "USB",
+     "note": "Monitored continuously (ERSA)"
+    },
+    {
+     "n": "RNZAF AOCC Auckland",
+     "f": 3.032,
+     "m": "USB",
+     "note": "0900-1000Z, 1900-2100Z (ERSA)"
+    },
+    {
+     "n": "RNZAF AOCC Auckland",
+     "f": 5.687,
+     "m": "USB",
+     "note": "1900-1000Z (ERSA)"
+    },
+    {
+     "n": "RNZAF AOCC Auckland",
+     "f": 8.974,
+     "m": "USB",
+     "note": "1900-1000Z (ERSA)"
+    },
+    {
+     "n": "RNZAF AOCC Auckland",
+     "f": 11.235,
+     "m": "USB",
+     "note": "1900-1000Z (ERSA)"
+    },
+    {
+     "n": "RNZAF AOCC Auckland",
+     "f": 13.206,
+     "m": "USB",
+     "note": "2100-0900Z (ERSA)"
+    },
+    {
+     "n": "PNG Defence Force primary",
+     "f": 5.746,
+     "m": "USB",
+     "note": "ERSA general net; Port Moresby H24, Lae 2200-0700; dial vs assigned not confirmed"
+    },
+    {
+     "n": "PNG Defence Force secondary",
+     "f": 7.496,
+     "m": "USB",
+     "note": "ERSA general net; Port Moresby H24, Lae 2200-0700; dial vs assigned not confirmed"
+    },
+    {
+     "n": "PNG Defence Force secondary",
+     "f": 3.175,
+     "m": "USB",
+     "note": "ERSA general net; Port Moresby H24, Lae 2200-0700; dial vs assigned not confirmed"
+    },
+    {
+     "n": "USAF HFGCS",
+     "f": 4.724,
+     "m": "USB",
+     "note": "Andersen (Guam), Hickam, Yokota, Diego Garcia etc"
+    },
+    {
+     "n": "USAF HFGCS",
+     "f": 8.992,
+     "m": "USB",
+     "note": "Andersen (Guam), Hickam, Yokota, Diego Garcia etc"
+    },
+    {
+     "n": "USAF HFGCS",
+     "f": 11.175,
+     "m": "USB",
+     "note": "Andersen (Guam), Hickam, Yokota, Diego Garcia etc"
+    },
+    {
+     "n": "USAF HFGCS",
+     "f": 15.016,
+     "m": "USB",
+     "note": "Andersen (Guam), Hickam, Yokota, Diego Garcia etc"
+    }
+   ]
+  },
+  {
+   "tab": "HF",
+   "group": "HF Marine",
+   "items": [
+    {
+     "n": "Distress & calling",
+     "f": 2.182,
+     "m": "USB",
+     "note": "GMDSS voice"
+    },
+    {
+     "n": "Distress & calling",
+     "f": 4.125,
+     "m": "USB",
+     "note": "GMDSS voice"
+    },
+    {
+     "n": "Distress & calling",
+     "f": 6.215,
+     "m": "USB",
+     "note": "GMDSS voice"
+    },
+    {
+     "n": "Distress & calling",
+     "f": 8.291,
+     "m": "USB",
+     "note": "GMDSS voice"
+    },
+    {
+     "n": "Distress & calling",
+     "f": 12.29,
+     "m": "USB",
+     "note": "GMDSS voice"
+    },
+    {
+     "n": "Distress & calling",
+     "f": 16.42,
+     "m": "USB",
+     "note": "GMDSS voice"
+    },
+    {
+     "n": "DSC distress (data)",
+     "f": 2.1858,
+     "m": "USB",
+     "note": "Assigned 2187.5 kHz; USB dial 1.7 kHz lower"
+    },
+    {
+     "n": "DSC distress (data)",
+     "f": 4.2058,
+     "m": "USB",
+     "note": "Assigned 4207.5 kHz; USB dial 1.7 kHz lower"
+    },
+    {
+     "n": "DSC distress (data)",
+     "f": 6.3103,
+     "m": "USB",
+     "note": "Assigned 6312 kHz; USB dial 1.7 kHz lower"
+    },
+    {
+     "n": "DSC distress (data)",
+     "f": 8.4128,
+     "m": "USB",
+     "note": "Assigned 8414.5 kHz; USB dial 1.7 kHz lower"
+    },
+    {
+     "n": "DSC distress (data)",
+     "f": 12.5753,
+     "m": "USB",
+     "note": "Assigned 12577 kHz; USB dial 1.7 kHz lower"
+    },
+    {
+     "n": "DSC distress (data)",
+     "f": 16.8028,
+     "m": "USB",
+     "note": "Assigned 16804.5 kHz; USB dial 1.7 kHz lower"
+    },
+    {
+     "n": "BoM VMC Charleville voice",
+     "f": 2.201,
+     "m": "USB",
+     "note": "Night 6pm-7am EST"
+    },
+    {
+     "n": "BoM VMC Charleville voice",
+     "f": 4.426,
+     "m": "USB",
+     "note": "Day 7am-6pm EST"
+    },
+    {
+     "n": "BoM VMC Charleville voice",
+     "f": 6.507,
+     "m": "USB",
+     "note": "Night 6pm-7am EST"
+    },
+    {
+     "n": "BoM VMC Charleville voice",
+     "f": 8.176,
+     "m": "USB",
+     "note": "24 h"
+    },
+    {
+     "n": "BoM VMC Charleville voice",
+     "f": 12.365,
+     "m": "USB",
+     "note": "24 h"
+    },
+    {
+     "n": "BoM VMC Charleville voice",
+     "f": 16.546,
+     "m": "USB",
+     "note": "Day 7am-6pm EST"
+    },
+    {
+     "n": "BoM VMW Wiluna voice",
+     "f": 2.056,
+     "m": "USB",
+     "note": "Night (WST)"
+    },
+    {
+     "n": "BoM VMW Wiluna voice",
+     "f": 4.149,
+     "m": "USB",
+     "note": "Day (WST)"
+    },
+    {
+     "n": "BoM VMW Wiluna voice",
+     "f": 6.23,
+     "m": "USB",
+     "note": "Night (WST)"
+    },
+    {
+     "n": "BoM VMW Wiluna voice",
+     "f": 8.113,
+     "m": "USB",
+     "note": "24 h"
+    },
+    {
+     "n": "BoM VMW Wiluna voice",
+     "f": 12.362,
+     "m": "USB",
+     "note": "24 h"
+    },
+    {
+     "n": "BoM VMW Wiluna voice",
+     "f": 16.528,
+     "m": "USB",
+     "note": "Day (WST)"
+    },
+    {
+     "n": "VMC Charleville fax",
+     "f": 2.6261,
+     "m": "USB",
+     "note": "Weatherfax; assigned 2628 kHz, USB dial 1.9 kHz lower. Night"
+    },
+    {
+     "n": "VMC Charleville fax",
+     "f": 5.0981,
+     "m": "USB",
+     "note": "Weatherfax; assigned 5100 kHz, USB dial 1.9 kHz lower. 24 h"
+    },
+    {
+     "n": "VMC Charleville fax",
+     "f": 11.0281,
+     "m": "USB",
+     "note": "Weatherfax; assigned 11030 kHz, USB dial 1.9 kHz lower. 24 h"
+    },
+    {
+     "n": "VMC Charleville fax",
+     "f": 13.9181,
+     "m": "USB",
+     "note": "Weatherfax; assigned 13920 kHz, USB dial 1.9 kHz lower. 24 h"
+    },
+    {
+     "n": "VMC Charleville fax",
+     "f": 20.4671,
+     "m": "USB",
+     "note": "Weatherfax; assigned 20469 kHz, USB dial 1.9 kHz lower. Day"
+    },
+    {
+     "n": "VMW Wiluna fax",
+     "f": 5.7531,
+     "m": "USB",
+     "note": "Weatherfax; assigned 5755 kHz, USB dial 1.9 kHz lower. Night"
+    },
+    {
+     "n": "VMW Wiluna fax",
+     "f": 7.5331,
+     "m": "USB",
+     "note": "Weatherfax; assigned 7535 kHz, USB dial 1.9 kHz lower. 24 h"
+    },
+    {
+     "n": "VMW Wiluna fax",
+     "f": 10.5531,
+     "m": "USB",
+     "note": "Weatherfax; assigned 10555 kHz, USB dial 1.9 kHz lower. 24 h"
+    },
+    {
+     "n": "VMW Wiluna fax",
+     "f": 15.6131,
+     "m": "USB",
+     "note": "Weatherfax; assigned 15615 kHz, USB dial 1.9 kHz lower. 24 h"
+    },
+    {
+     "n": "VMW Wiluna fax",
+     "f": 18.0581,
+     "m": "USB",
+     "note": "Weatherfax; assigned 18060 kHz, USB dial 1.9 kHz lower. Day"
+    },
+    {
+     "n": "Honolulu KVM70 fax",
+     "f": 9.9806,
+     "m": "USB",
+     "note": "Weatherfax; assigned 9982.5 kHz, USB dial 1.9 kHz lower."
+    },
+    {
+     "n": "Honolulu KVM70 fax",
+     "f": 11.0881,
+     "m": "USB",
+     "note": "Weatherfax; assigned 11090 kHz, USB dial 1.9 kHz lower."
+    },
+    {
+     "n": "Honolulu KVM70 fax",
+     "f": 16.1331,
+     "m": "USB",
+     "note": "Weatherfax; assigned 16135 kHz, USB dial 1.9 kHz lower."
+    },
+    {
+     "n": "Tokyo JMH fax",
+     "f": 3.6206,
+     "m": "USB",
+     "note": "Weatherfax; assigned 3622.5 kHz, USB dial 1.9 kHz lower."
+    },
+    {
+     "n": "Tokyo JMH fax",
+     "f": 7.7931,
+     "m": "USB",
+     "note": "Weatherfax; assigned 7795 kHz, USB dial 1.9 kHz lower."
+    },
+    {
+     "n": "Tokyo JMH fax",
+     "f": 13.9866,
+     "m": "USB",
+     "note": "Weatherfax; assigned 13988.5 kHz, USB dial 1.9 kHz lower."
+    },
+    {
+     "n": "Ship/shore simplex working",
+     "f": 4.146,
+     "m": "USB",
+     "note": "Also used by Taupo Maritime Radio"
+    },
+    {
+     "n": "Ship/shore simplex working",
+     "f": 6.227,
+     "m": "USB",
+     "note": "Also used by Taupo Maritime Radio"
+    },
+    {
+     "n": "Ship/shore simplex working",
+     "f": 8.294,
+     "m": "USB",
+     "note": "Also used by Taupo Maritime Radio"
+    },
+    {
+     "n": "Ship/shore simplex working",
+     "f": 12.353,
+     "m": "USB",
+     "note": "Also used by Taupo Maritime Radio"
+    },
+    {
+     "n": "Ship/shore simplex working",
+     "f": 16.534,
+     "m": "USB",
+     "note": "Also used by Taupo Maritime Radio"
+    },
+    {
+     "n": "Ship/shore simplex working",
+     "f": 16.537,
+     "m": "USB",
+     "note": "Also used by Taupo Maritime Radio"
+    },
+    {
+     "n": "Taupo Maritime Radio ZLM working",
+     "f": 6.224,
+     "m": "USB",
+     "note": "LINZ almanac; broadcast times at MetService"
+    },
+    {
+     "n": "Taupo Maritime Radio ZLM working",
+     "f": 8.297,
+     "m": "USB",
+     "note": "LINZ almanac; broadcast times at MetService"
+    },
+    {
+     "n": "Taupo Maritime Radio ZLM working",
+     "f": 12.356,
+     "m": "USB",
+     "note": "LINZ almanac; broadcast times at MetService"
+    },
+    {
+     "n": "Taupo Maritime Radio ZLM working",
+     "f": 12.359,
+     "m": "USB",
+     "note": "LINZ almanac; broadcast times at MetService"
+    },
+    {
+     "n": "Taupo Maritime Radio ZLM working",
+     "f": 16.531,
+     "m": "USB",
+     "note": "LINZ almanac; broadcast times at MetService"
+    },
+    {
+     "n": "Taupo Maritime Radio ZLM working",
+     "f": 16.54,
+     "m": "USB",
+     "note": "LINZ almanac; broadcast times at MetService"
+    },
+    {
+     "n": "Marine inshore working 2524",
+     "f": 2.524,
+     "m": "USB",
+     "note": "Unverified current use"
+    },
+    {
+     "n": "27 MHz marine distress/calling",
+     "f": 27.88,
+     "m": "AM",
+     "note": "Ch 88"
+    },
+    {
+     "n": "27 MHz marine safety",
+     "f": 27.86,
+     "m": "AM",
+     "note": "Ch 86; weather/safety"
+    },
+    {
+     "n": "27 MHz marine rescue/club",
+     "f": 27.9,
+     "m": "AM",
+     "note": "Unverified"
+    }
+   ]
+  },
+  {
+   "tab": "HF",
+   "group": "HF Civil",
+   "items": [
+    {
+     "n": "VKS-737 Ch1",
+     "f": 5.455,
+     "m": "USB",
+     "note": "Secondary sked channel"
+    },
+    {
+     "n": "VKS-737 Ch2",
+     "f": 8.022,
+     "m": "USB",
+     "note": "Primary sked channel"
+    },
+    {
+     "n": "VKS-737 Ch3",
+     "f": 11.612,
+     "m": "USB",
+     "note": "General/telephone"
+    },
+    {
+     "n": "VKS-737 Ch4",
+     "f": 14.977,
+     "m": "USB",
+     "note": "Minimal skeds"
+    },
+    {
+     "n": "VKS-737 Ch5",
+     "f": 3.995,
+     "m": "USB",
+     "note": "Short range"
+    },
+    {
+     "n": "VKS-737 Ch6",
+     "f": 6.796,
+     "m": "USB",
+     "note": "Medium range"
+    },
+    {
+     "n": "VKS-737 Ch7",
+     "f": 10.18,
+     "m": "USB",
+     "note": "General"
+    },
+    {
+     "n": "RFDS Qld Cairns/Charleville/Mt Isa",
+     "f": 2.02,
+     "m": "USB",
+     "note": "Unverified/legacy (2003 list); Qld HF emergency contact moved to VKS-737 in 2010"
+    },
+    {
+     "n": "RFDS Qld Charleville",
+     "f": 4.98,
+     "m": "USB",
+     "note": "Unverified/legacy (2003 list); Qld HF emergency contact moved to VKS-737 in 2010"
+    },
+    {
+     "n": "RFDS Qld Charleville",
+     "f": 6.845,
+     "m": "USB",
+     "note": "Unverified/legacy (2003 list); Qld HF emergency contact moved to VKS-737 in 2010"
+    },
+    {
+     "n": "RFDS Qld Mt Isa",
+     "f": 5.11,
+     "m": "USB",
+     "note": "Unverified/legacy (2003 list); Qld HF emergency contact moved to VKS-737 in 2010"
+    },
+    {
+     "n": "RFDS Qld Mt Isa",
+     "f": 6.965,
+     "m": "USB",
+     "note": "Unverified/legacy (2003 list); Qld HF emergency contact moved to VKS-737 in 2010"
+    },
+    {
+     "n": "RFDS Qld Cairns",
+     "f": 2.26,
+     "m": "USB",
+     "note": "Unverified/legacy (2003 list); Qld HF emergency contact moved to VKS-737 in 2010"
+    },
+    {
+     "n": "RFDS Qld Cairns",
+     "f": 5.145,
+     "m": "USB",
+     "note": "Unverified/legacy (2003 list); Qld HF emergency contact moved to VKS-737 in 2010"
+    },
+    {
+     "n": "RFDS Qld Cairns",
+     "f": 7.465,
+     "m": "USB",
+     "note": "Unverified/legacy (2003 list); Qld HF emergency contact moved to VKS-737 in 2010"
+    },
+    {
+     "n": "VKE-237 4WD network",
+     "f": 3.8905,
+     "m": "USB",
+     "note": "Tecsun 2026 guide; current operation unverified"
+    },
+    {
+     "n": "VKE-237 4WD network",
+     "f": 5.135,
+     "m": "USB",
+     "note": "Tecsun 2026 guide; current operation unverified"
+    },
+    {
+     "n": "VKE-237 4WD network",
+     "f": 6.79,
+     "m": "USB",
+     "note": "Tecsun 2026 guide; current operation unverified"
+    },
+    {
+     "n": "VKE-237 4WD network",
+     "f": 7.899,
+     "m": "USB",
+     "note": "Tecsun 2026 guide; current operation unverified"
+    },
+    {
+     "n": "VKE-237 4WD network",
+     "f": 9.985,
+     "m": "USB",
+     "note": "Tecsun 2026 guide; current operation unverified"
+    },
+    {
+     "n": "VKE-237 4WD network",
+     "f": 11.487,
+     "m": "USB",
+     "note": "Tecsun 2026 guide; current operation unverified"
+    },
+    {
+     "n": "VKE-237 4WD network",
+     "f": 12.197,
+     "m": "USB",
+     "note": "Tecsun 2026 guide; current operation unverified"
+    },
+    {
+     "n": "VKE-237 4WD network",
+     "f": 14.662,
+     "m": "USB",
+     "note": "Tecsun 2026 guide; current operation unverified"
+    },
+    {
+     "n": "VKE-237 4WD network",
+     "f": 15.972,
+     "m": "USB",
+     "note": "Tecsun 2026 guide; current operation unverified"
+    },
+    {
+     "n": "VMS-469 Reids Radio Data",
+     "f": 7.899,
+     "m": "USB",
+     "note": "Also 3995/5455/11612/14977; current operation unverified"
+    },
+    {
+     "n": "VMD-750 Austravel Safety Net",
+     "f": 3.175,
+     "m": "USB",
+     "note": "Tecsun 2026 guide; current operation unverified"
+    },
+    {
+     "n": "VMD-750 Austravel Safety Net",
+     "f": 5.127,
+     "m": "USB",
+     "note": "Tecsun 2026 guide; current operation unverified"
+    },
+    {
+     "n": "VMD-750 Austravel Safety Net",
+     "f": 5.27,
+     "m": "USB",
+     "note": "Tecsun 2026 guide; current operation unverified"
+    },
+    {
+     "n": "VMD-750 Austravel Safety Net",
+     "f": 6.793,
+     "m": "USB",
+     "note": "Tecsun 2026 guide; current operation unverified"
+    },
+    {
+     "n": "VMD-750 Austravel Safety Net",
+     "f": 7.652,
+     "m": "USB",
+     "note": "Tecsun 2026 guide; current operation unverified"
+    },
+    {
+     "n": "VMD-750 Austravel Safety Net",
+     "f": 9.323,
+     "m": "USB",
+     "note": "Tecsun 2026 guide; current operation unverified"
+    },
+    {
+     "n": "VMD-750 Austravel Safety Net",
+     "f": 10.203,
+     "m": "USB",
+     "note": "Tecsun 2026 guide; current operation unverified"
+    },
+    {
+     "n": "VMD-750 Austravel Safety Net",
+     "f": 13.91,
+     "m": "USB",
+     "note": "Tecsun 2026 guide; current operation unverified"
+    },
+    {
+     "n": "VMD-750 Austravel Safety Net",
+     "f": 17.463,
+     "m": "USB",
+     "note": "Tecsun 2026 guide; current operation unverified"
+    },
+    {
+     "n": "HF Touring Club AXD-888",
+     "f": 5.105,
+     "m": "USB",
+     "note": "Selected channels; current operation unverified"
+    },
+    {
+     "n": "HF Touring Club AXD-888",
+     "f": 7.999,
+     "m": "USB",
+     "note": "Selected channels; current operation unverified"
+    },
+    {
+     "n": "HF Touring Club AXD-888",
+     "f": 11.407,
+     "m": "USB",
+     "note": "Selected channels; current operation unverified"
+    },
+    {
+     "n": "HF Touring Club AXD-888",
+     "f": 15.8905,
+     "m": "USB",
+     "note": "Selected channels; current operation unverified"
+    },
+    {
+     "n": "Australian Travellers Net (ham)",
+     "f": 14.116,
+     "m": "USB",
+     "note": "Daily 0200-0300Z (WIA)"
+    },
+    {
+     "n": "Amateur FT8 80 m",
+     "f": 3.573,
+     "m": "USB",
+     "note": "WIA 2026 band plan"
+    },
+    {
+     "n": "Amateur FT8 40 m",
+     "f": 7.074,
+     "m": "USB",
+     "note": "WIA 2026 band plan"
+    },
+    {
+     "n": "Amateur FT8 30 m",
+     "f": 10.136,
+     "m": "USB",
+     "note": "WIA 2026 band plan"
+    },
+    {
+     "n": "Amateur FT8 20 m",
+     "f": 14.074,
+     "m": "USB",
+     "note": "WIA 2026 band plan"
+    },
+    {
+     "n": "Amateur FT8 17 m",
+     "f": 18.1,
+     "m": "USB",
+     "note": "WIA 2026 band plan"
+    },
+    {
+     "n": "Amateur FT8 15 m",
+     "f": 21.074,
+     "m": "USB",
+     "note": "WIA 2026 band plan"
+    },
+    {
+     "n": "Amateur FT8 10 m",
+     "f": 28.074,
+     "m": "USB",
+     "note": "WIA 2026 band plan"
+    },
+    {
+     "n": "Amateur CW QRP 40 m",
+     "f": 7.03,
+     "m": "CW",
+     "note": "WIA 2026 band plan"
+    },
+    {
+     "n": "Amateur CW QRP 20 m",
+     "f": 14.06,
+     "m": "CW",
+     "note": "WIA 2026 band plan"
+    },
+    {
+     "n": "Amateur SSB QRP 40 m",
+     "f": 7.09,
+     "m": "LSB",
+     "note": "WIA 2026 band plan"
+    },
+    {
+     "n": "Amateur SSB QRP 20 m",
+     "f": 14.285,
+     "m": "USB",
+     "note": "WIA 2026 band plan"
+    },
+    {
+     "n": "Amateur SSB QRP 10 m",
+     "f": 28.36,
+     "m": "USB",
+     "note": "WIA 2026 band plan"
+    },
+    {
+     "n": "Amateur SSTV 40 m",
+     "f": 7.171,
+     "m": "LSB",
+     "note": "WIA 2026 band plan"
+    },
+    {
+     "n": "Amateur SSTV 20 m",
+     "f": 14.23,
+     "m": "USB",
+     "note": "WIA 2026 band plan"
+    },
+    {
+     "n": "Amateur IBP beacons 20 m",
+     "f": 14.1,
+     "m": "CW",
+     "note": "WIA 2026 band plan"
+    },
+    {
+     "n": "Amateur IBP beacons 10 m",
+     "f": 28.2,
+     "m": "CW",
+     "note": "WIA 2026 band plan"
+    },
+    {
+     "n": "HF CB Ch11 AM calling",
+     "f": 27.085,
+     "m": "AM",
+     "note": "Unverified: not checked against ACMA"
+    },
+    {
+     "n": "HF CB Ch35 SSB calling",
+     "f": 27.355,
+     "m": "LSB",
+     "note": "Unverified: not checked against ACMA"
+    },
+    {
+     "n": "HF CB Ch16 SSB calling",
+     "f": 27.155,
+     "m": "LSB",
+     "note": "Unverified: not checked against ACMA"
+    },
+    {
+     "n": "HF CB Ch8 road",
+     "f": 27.055,
+     "m": "AM",
+     "note": "Unverified: not checked against ACMA"
+    },
+    {
+     "n": "Time WWV / WWVH",
+     "f": 2.5,
+     "m": "AM",
+     "note": "US/Hawaii; NWS voice storm warnings ended Jan 2019"
+    },
+    {
+     "n": "Time WWV / WWVH",
+     "f": 5.0,
+     "m": "AM",
+     "note": "US/Hawaii; NWS voice storm warnings ended Jan 2019"
+    },
+    {
+     "n": "Time WWV / WWVH",
+     "f": 10.0,
+     "m": "AM",
+     "note": "US/Hawaii; NWS voice storm warnings ended Jan 2019"
+    },
+    {
+     "n": "Time WWV / WWVH",
+     "f": 15.0,
+     "m": "AM",
+     "note": "US/Hawaii; NWS voice storm warnings ended Jan 2019"
+    },
+    {
+     "n": "Time WWV / WWVH",
+     "f": 20.0,
+     "m": "AM",
+     "note": "US/Hawaii; NWS voice storm warnings ended Jan 2019"
+    },
+    {
+     "n": "Time WWV",
+     "f": 25.0,
+     "m": "AM",
+     "note": "Experimental"
+    },
+    {
+     "n": "4TRP Townsville",
+     "f": 2.355,
+     "m": "AM",
+     "note": "Low power; BDXC Pacific guide Jul 2025"
+    },
+    {
+     "n": "Shortwave Australia",
+     "f": 2.31,
+     "m": "AM",
+     "note": "Low power; BDXC Pacific guide Jul 2025"
+    },
+    {
+     "n": "Shortwave Australia",
+     "f": 4.835,
+     "m": "AM",
+     "note": "Low power; BDXC Pacific guide Jul 2025"
+    },
+    {
+     "n": "Radio 567 Wee Waa",
+     "f": 2.325,
+     "m": "AM",
+     "note": "Low power; BDXC Pacific guide Jul 2025"
+    },
+    {
+     "n": "Radio 567 Wee Waa",
+     "f": 4.97,
+     "m": "AM",
+     "note": "Low power; BDXC Pacific guide Jul 2025"
+    },
+    {
+     "n": "Bay Islands Radio (Qld)",
+     "f": 5.045,
+     "m": "AM",
+     "note": "Low power; BDXC Pacific guide Jul 2025"
+    },
+    {
+     "n": "Radio 4KZ Innisfail",
+     "f": 5.055,
+     "m": "AM",
+     "note": "Unverified: reported off air in 2024"
+    },
+    {
+     "n": "Unique Radio NSW",
+     "f": 3.21,
+     "m": "AM",
+     "note": "Unverified: reported off air Apr 2024"
+    },
+    {
+     "n": "SIBC Solomon Islands",
+     "f": 5.02,
+     "m": "AM",
+     "note": "1900-1200Z, music overnight"
+    },
+    {
+     "n": "Radio Vanuatu",
+     "f": 3.945,
+     "m": "AM",
+     "note": "One in use at a time, about 1830-1100Z"
+    },
+    {
+     "n": "Radio Vanuatu",
+     "f": 7.26,
+     "m": "AM",
+     "note": "One in use at a time, about 1830-1100Z"
+    },
+    {
+     "n": "Radio Vanuatu",
+     "f": 9.96,
+     "m": "AM",
+     "note": "One in use at a time, about 1830-1100Z"
+    },
+    {
+     "n": "RNZ Pacific",
+     "f": 7.39,
+     "m": "AM",
+     "note": "1259-1650Z B26 (hobby schedule)"
+    },
+    {
+     "n": "RNZ Pacific",
+     "f": 9.7,
+     "m": "AM",
+     "note": "1059-1258, 1651-1758Z B26 (hobby schedule)"
+    },
+    {
+     "n": "RNZ Pacific",
+     "f": 11.725,
+     "m": "AM",
+     "note": "0659-1058, 1759-1858Z B26 (hobby schedule)"
+    },
+    {
+     "n": "RNZ Pacific",
+     "f": 13.69,
+     "m": "AM",
+     "note": "0659-1058, 1859-1958Z B26 (hobby schedule)"
+    },
+    {
+     "n": "RNZ Pacific",
+     "f": 15.72,
+     "m": "AM",
+     "note": "1959-0658Z B26 (hobby schedule)"
+    },
+    {
+     "n": "RNZ Pacific",
+     "f": 17.675,
+     "m": "AM",
+     "note": "2059-0558Z B26 (hobby schedule)"
+    },
+    {
+     "n": "Hope Radio Palau",
+     "f": 9.965,
+     "m": "AM",
+     "note": "Part-time schedule (2025)"
+    },
+    {
+     "n": "Hope Radio Palau",
+     "f": 15.68,
+     "m": "AM",
+     "note": "Part-time schedule (2025)"
+    },
+    {
+     "n": "Reach Beyond Kununurra",
+     "f": 11.9,
+     "m": "AM",
+     "note": "Beamed to Asia; schedule varies"
+    },
+    {
+     "n": "Reach Beyond Kununurra",
+     "f": 15.46,
+     "m": "AM",
+     "note": "Beamed to Asia; schedule varies"
+    }
+   ]
+  },
+  {
+   "tab": "HF",
+   "group": "HF Emergency Services",
+   "items": [
+    {
+     "n": "Marine distress & calling",
+     "f": 4.125,
+     "m": "USB",
+     "note": "Also 12290, 16420"
+    },
+    {
+     "n": "Marine distress & calling",
+     "f": 6.215,
+     "m": "USB",
+     "note": "Also 12290, 16420"
+    },
+    {
+     "n": "Marine distress & calling",
+     "f": 8.291,
+     "m": "USB",
+     "note": "Also 12290, 16420"
+    },
+    {
+     "n": "Marine distress MF",
+     "f": 2.182,
+     "m": "USB",
+     "note": ""
+    },
+    {
+     "n": "SAR on-scene (aero)",
+     "f": 3.023,
+     "m": "USB",
+     "note": "Search and rescue"
+    },
+    {
+     "n": "SAR on-scene (aero)",
+     "f": 5.68,
+     "m": "USB",
+     "note": "Search and rescue"
+    },
+    {
+     "n": "ADF military distress",
+     "f": 5.696,
+     "m": "USB",
+     "note": "ERSA"
+    },
+    {
+     "n": "VKS-737 Ch2 (RFDS access)",
+     "f": 8.022,
+     "m": "USB",
+     "note": "Qld RFDS HF emergency contact via VKS-737 selcall (2010 notice)"
+    },
+    {
+     "n": "VKS-737 Ch1",
+     "f": 5.455,
+     "m": "USB",
+     "note": "Secondary"
+    },
+    {
+     "n": "RFDS Qld 2020 (legacy)",
+     "f": 2.02,
+     "m": "USB",
+     "note": "Unverified; do not rely on for emergencies"
+    },
+    {
+     "n": "Amateur emergency centre",
+     "f": 3.6,
+     "m": "LSB",
+     "note": "IARU R3 (WIA 2026)"
+    },
+    {
+     "n": "Amateur emergency centre",
+     "f": 3.61,
+     "m": "LSB",
+     "note": "VK (WIA 2026)"
+    },
+    {
+     "n": "Amateur emergency centre",
+     "f": 7.11,
+     "m": "LSB",
+     "note": "IARU R3 (WIA 2026)"
+    },
+    {
+     "n": "Amateur emergency centre",
+     "f": 14.3,
+     "m": "USB",
+     "note": "incl. WICEN (WIA 2026)"
+    },
+    {
+     "n": "Amateur emergency centre",
+     "f": 18.16,
+     "m": "USB",
+     "note": "incl. WICEN (WIA 2026)"
+    },
+    {
+     "n": "Amateur emergency centre",
+     "f": 21.36,
+     "m": "USB",
+     "note": "incl. WICEN (WIA 2026)"
+    },
+    {
+     "n": "Amateur emergency centre",
+     "f": 24.95,
+     "m": "USB",
+     "note": "WICEN (WIA 2026)"
+    },
+    {
+     "n": "Amateur emergency centre",
+     "f": 28.45,
+     "m": "USB",
+     "note": "WICEN domestic (WIA 2026)"
+    },
+    {
+     "n": "HF CB Ch9 emergency",
+     "f": 27.065,
+     "m": "AM",
+     "note": "Unverified: not checked against ACMA"
+    }
+   ]
+  }
+ ]
+}

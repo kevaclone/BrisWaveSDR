@@ -1,0 +1,1951 @@
+{
+ "sources": [
+  {
+   "title": "ERSA Brisbane YBBN FAC 26 Nov 2026 (mirror)",
+   "url": "https://www.crc.id.au/xplane/charts/ERSA-2026-NOV-26/Brisbane%20(YBBN)%20FAC.pdf"
+  },
+  {
+   "title": "ERSA YBAF 26 Nov 2026",
+   "url": "https://www.airservicesaustralia.com/aip/pending/ersa/FAC_YBAF_26NOV2026.pdf"
+  },
+  {
+   "title": "ERSA YRED (Sep 2026, mirror)",
+   "url": "https://www.crc.id.au/xplane/charts/ERSA-2026-SEP-03/Redcliffe%20(YRED)%20FAC.pdf"
+  },
+  {
+   "title": "ERSA YBCG",
+   "url": "https://www.airservicesaustralia.com/aip/current/ersa/FAC_YBCG_12JUN2025.pdf"
+  },
+  {
+   "title": "ERSA YBSU",
+   "url": "https://www.airservicesaustralia.com/aip/pending/ersa/FAC_YBSU_09JUL2026.pdf"
+  },
+  {
+   "title": "ERSA YSPT",
+   "url": "https://www.airservicesaustralia.com/aip/pending/ersa/FAC_YSPT_09JUL2026.pdf"
+  },
+  {
+   "title": "Caboolture Aerodrome Operations Manual",
+   "url": "https://www.cabooltureaeroclub.com.au/wp-content/uploads/2025/12/Caboolture-Operations-Manual-V1.7-Oct-2025.pdf"
+  },
+  {
+   "title": "CASA Flying the Gold Coast",
+   "url": "https://www.casa.gov.au/sites/default/files/2021-09/stay-ontrack-flying-the-gold-coast.pdf"
+  },
+  {
+   "title": "CASA radio use at CTAFs",
+   "url": "https://www.casa.gov.au/node/165868"
+  },
+  {
+   "title": "OurAirports Caloundra",
+   "url": "https://ourairports.com/airports/YCDR/frequencies.html"
+  },
+  {
+   "title": "AvSEF Gympie frequency consultation",
+   "url": "https://www.avsef.gov.au/consultations/proposed-change-aeronautical-frequency-use-gympie-aerodrome"
+  },
+  {
+   "title": "Wikipedia Heck Field",
+   "url": "https://en.wikipedia.org/wiki/Heck_Field"
+  },
+  {
+   "title": "MSQ marine radios",
+   "url": "https://www.msq.qld.gov.au/safety/marine-radios"
+  },
+  {
+   "title": "MSQ Brisbane port procedures",
+   "url": "https://www.msq.qld.gov.au/shipping/port-procedures/port-procedures-brisbane"
+  },
+  {
+   "title": "Marine Rescue Queensland Southport East",
+   "url": "https://www.mrq.qld.gov.au/rescue-units/mrq-southport-east"
+  },
+  {
+   "title": "Marine Rescue Queensland Mooloolaba",
+   "url": "https://www.mrq.qld.gov.au/rescue-units/mrq-mooloolaba"
+  },
+  {
+   "title": "Marine Rescue Queensland Noosa",
+   "url": "https://www.mrq.qld.gov.au/rescue-units/mrq-noosa"
+  },
+  {
+   "title": "Sequest marine channels",
+   "url": "https://www.sequestradio.org/marinechannels"
+  },
+  {
+   "title": "VHF marine channel frequencies",
+   "url": "https://www.offshoreblue.com/comms/vhf-frequencies.php"
+  },
+  {
+   "title": "Wikipedia UHF CB",
+   "url": "https://en.wikipedia.org/wiki/UHF_CB"
+  },
+  {
+   "title": "LIPD class licence text (copy of 2000 version)",
+   "url": "https://matt.ucc.asn.au/nowire/lipd.html"
+  },
+  {
+   "title": "WIA Repeater Directory 5 Jul 2026",
+   "url": "https://www.wia.org.au/members/repeaters/data/documents/Repeater%20Directory%20260705.pdf"
+  },
+  {
+   "title": "Brisbane WICEN frequencies",
+   "url": "https://brisbanewicen.org.au/technical/frequencies/"
+  },
+  {
+   "title": "RadioReference QFES",
+   "url": "https://www.radioreference.com/db/aid/1039"
+  },
+  {
+   "title": "RadioReference Queensland GWN",
+   "url": "https://www.radioreference.com/db/sid/7805"
+  },
+  {
+   "title": "Marine Rescue Queensland, Bribie Island",
+   "url": "https://www.mrq.qld.gov.au/rescue-units/mrq-bribie-island"
+  },
+  {
+   "title": "Sunshine Coast Amateur Radio Club",
+   "url": "https://www.wia.org.au/clubs/vk4/SunshineCoastAmateurRadioClub"
+  },
+  {
+   "title": "City of Brisbane Radio Society",
+   "url": "https://www.wia.org.au/clubs/vk4/CityOfBrisbaneRadioSociety"
+  },
+  {
+   "title": "Brisbane Amateur Radio Club repeaters",
+   "url": "https://barc.org.au/repeaters/"
+  }
+ ],
+ "groups": [
+  {
+   "tab": "Air",
+   "group": "Air Brisbane",
+   "items": [
+    {
+     "n": "Brisbane ATIS (VOR)",
+     "f": 113.2,
+     "m": "AM",
+     "note": "ERSA 26 Nov 2026"
+    },
+    {
+     "n": "Brisbane ATIS",
+     "f": 125.5,
+     "m": "AM",
+     "note": "ERSA"
+    },
+    {
+     "n": "Brisbane Delivery",
+     "f": 118.85,
+     "m": "AM",
+     "note": "ERSA"
+    },
+    {
+     "n": "Brisbane Ground (north of B7)",
+     "f": 121.7,
+     "m": "AM",
+     "note": "Domestic aprons north of B7, GA maintenance"
+    },
+    {
+     "n": "Brisbane Ground (south)",
+     "f": 122.25,
+     "m": "AM",
+     "note": "Aprons south of A7/B7"
+    },
+    {
+     "n": "Brisbane Ground (N/W)",
+     "f": 124.05,
+     "m": "AM",
+     "note": "Taxiways north and west, GA aprons"
+    },
+    {
+     "n": "Brisbane Tower 01L/19R",
+     "f": 118.0,
+     "m": "AM",
+     "note": "ERSA"
+    },
+    {
+     "n": "Brisbane Tower 01R/19L",
+     "f": 120.5,
+     "m": "AM",
+     "note": "ERSA"
+    },
+    {
+     "n": "Brisbane Approach NW",
+     "f": 124.7,
+     "m": "AM",
+     "note": "ERSA"
+    },
+    {
+     "n": "Brisbane Approach SE",
+     "f": 125.6,
+     "m": "AM",
+     "note": "ERSA"
+    },
+    {
+     "n": "Brisbane Finals",
+     "f": 119.25,
+     "m": "AM",
+     "note": "ERSA"
+    },
+    {
+     "n": "Brisbane Departures 1",
+     "f": 118.45,
+     "m": "AM",
+     "note": "ERSA"
+    },
+    {
+     "n": "Brisbane Departures 2",
+     "f": 133.45,
+     "m": "AM",
+     "note": "ERSA"
+    },
+    {
+     "n": "Brisbane Centre (YBBN)",
+     "f": 121.2,
+     "m": "AM",
+     "note": "ERSA FIA; also used as Oakey area per CASA"
+    },
+    {
+     "n": "Brisbane Centre (GA)",
+     "f": 125.7,
+     "m": "AM",
+     "note": "On ground YBAF/YRED; SSR codes, clearances; approach for Archerfield area"
+    },
+    {
+     "n": "YBBN Rescue Fire Fighting",
+     "f": 131.0,
+     "m": "AM",
+     "note": "Via ATC"
+    },
+    {
+     "n": "Archerfield ATIS",
+     "f": 120.9,
+     "m": "AM",
+     "note": "Tower hours"
+    },
+    {
+     "n": "Archerfield Ground",
+     "f": 119.9,
+     "m": "AM",
+     "note": "ERSA"
+    },
+    {
+     "n": "Archerfield Tower / CTAF",
+     "f": 118.1,
+     "m": "AM",
+     "note": "CTAF outside tower hours"
+    },
+    {
+     "n": "Archerfield Tower 2",
+     "f": 123.6,
+     "m": "AM",
+     "note": "Check ATIS for which tower freq"
+    },
+    {
+     "n": "Archerfield AWIS",
+     "f": 128.4,
+     "m": "AM",
+     "note": "One-second pulse to activate"
+    },
+    {
+     "n": "Redcliffe CTAF",
+     "f": 127.15,
+     "m": "AM",
+     "note": "ERSA Sep 2026. An older consultation page shows 125.15"
+    },
+    {
+     "n": "Caboolture CTAF",
+     "f": 125.85,
+     "m": "AM",
+     "note": "Aero club ops manual Oct 2025"
+    },
+    {
+     "n": "Caboolture gliding 1",
+     "f": 122.5,
+     "m": "AM",
+     "note": "Gliders near YCAB"
+    },
+    {
+     "n": "Caboolture gliding 2",
+     "f": 122.7,
+     "m": "AM",
+     "note": "Gliders near YCAB"
+    },
+    {
+     "n": "Caboolture gliding 3",
+     "f": 122.9,
+     "m": "AM",
+     "note": "Gliders near YCAB"
+    },
+    {
+     "n": "Amberley Clearance",
+     "f": 134.6,
+     "m": "AM",
+     "note": "Transit of Amberley restricted airspace"
+    },
+    {
+     "n": "Generic CTAF",
+     "f": 126.7,
+     "m": "AM",
+     "note": "Unlisted aerodromes, e.g. Kilcoy"
+    },
+    {
+     "n": "Air Emergency (Guard)",
+     "f": 121.5,
+     "m": "AM",
+     "note": "International distress; standard allocation"
+    }
+   ]
+  },
+  {
+   "tab": "Air",
+   "group": "Air Gold Coast",
+   "items": [
+    {
+     "n": "Gold Coast ATIS 1 (VOR)",
+     "f": 112.3,
+     "m": "AM",
+     "note": "24 h. ERSA Jun 2025"
+    },
+    {
+     "n": "Gold Coast ATIS 2 / AWIS",
+     "f": 134.5,
+     "m": "AM",
+     "note": "ATIS in tower hours, AWIS otherwise"
+    },
+    {
+     "n": "Gold Coast Delivery",
+     "f": 128.75,
+     "m": "AM",
+     "note": ""
+    },
+    {
+     "n": "Gold Coast Ground",
+     "f": 121.8,
+     "m": "AM",
+     "note": ""
+    },
+    {
+     "n": "Gold Coast Tower / CTAF",
+     "f": 118.7,
+     "m": "AM",
+     "note": "CTAF outside tower hours"
+    },
+    {
+     "n": "Brisbane Approach (Gold Coast)",
+     "f": 123.5,
+     "m": "AM",
+     "note": ""
+    },
+    {
+     "n": "Brisbane Centre (YBCG ground)",
+     "f": 119.5,
+     "m": "AM",
+     "note": "Outside tower hours; codes and clearances"
+    },
+    {
+     "n": "Gold Coast Rescue Fire Fighting",
+     "f": 131.0,
+     "m": "AM",
+     "note": ""
+    },
+    {
+     "n": "Platinum Business Aviation (YBCG)",
+     "f": 131.975,
+     "m": "AM",
+     "note": "FBO company channel"
+    },
+    {
+     "n": "Southport CTAF / wind advisory",
+     "f": 119.0,
+     "m": "AM",
+     "note": "YSPT"
+    },
+    {
+     "n": "Heck Field CTAF",
+     "f": 119.0,
+     "m": "AM",
+     "note": "unverified: Wikipedia says shared with Southport"
+    },
+    {
+     "n": "YTYH / YMUR CTAF",
+     "f": 126.7,
+     "m": "AM",
+     "note": "CASA Gold Coast guide"
+    }
+   ]
+  },
+  {
+   "tab": "Air",
+   "group": "Air Sunshine Coast",
+   "items": [
+    {
+     "n": "Sunshine Coast ATIS / AWIS",
+     "f": 119.8,
+     "m": "AM",
+     "note": "ERSA Jul 2026"
+    },
+    {
+     "n": "Sunshine Coast ATIS (VOR)",
+     "f": 114.2,
+     "m": "AM",
+     "note": ""
+    },
+    {
+     "n": "Sunshine Coast Ground",
+     "f": 121.1,
+     "m": "AM",
+     "note": ""
+    },
+    {
+     "n": "Sunshine Coast Tower / CTAF",
+     "f": 124.4,
+     "m": "AM",
+     "note": "CTAF when tower closed"
+    },
+    {
+     "n": "Brisbane Centre (YBSU airspace)",
+     "f": 129.0,
+     "m": "AM",
+     "note": ""
+    },
+    {
+     "n": "Brisbane Centre (YBSU ground)",
+     "f": 135.2,
+     "m": "AM",
+     "note": "Outside tower hours"
+    },
+    {
+     "n": "YBSU Rescue Fire Fighting",
+     "f": 131.0,
+     "m": "AM",
+     "note": ""
+    },
+    {
+     "n": "Caloundra CTAF",
+     "f": 125.85,
+     "m": "AM",
+     "note": "OurAirports and AvSEF; not checked against ERSA"
+    },
+    {
+     "n": "Noosa CTAF",
+     "f": 126.7,
+     "m": "AM",
+     "note": "Generic CTAF per AvSEF consultation; unverified against ERSA"
+    },
+    {
+     "n": "Gympie CTAF",
+     "f": 126.7,
+     "m": "AM",
+     "note": "unverified: change to a discrete frequency was proposed"
+    }
+   ]
+  },
+  {
+   "tab": "Marine",
+   "group": "Marine VHF",
+   "items": [
+    {
+     "n": "Ch16 Distress & Calling",
+     "f": 156.8,
+     "m": "NFM",
+     "note": "MSQ and Marine Rescue 24/7"
+    },
+    {
+     "n": "Ch67 Supplementary / Weather",
+     "f": 156.375,
+     "m": "NFM",
+     "note": "MSQ listening watch; weather broadcasts (Seaway Tower Southport)"
+    },
+    {
+     "n": "Ch12 Brisbane VTS",
+     "f": 156.6,
+     "m": "NFM",
+     "note": "Port of Brisbane, per MSQ port procedures"
+    },
+    {
+     "n": "Ch13 Brisbane River / S Moreton Bay",
+     "f": 156.65,
+     "m": "NFM",
+     "note": "Navigation safety"
+    },
+    {
+     "n": "Ch72 Intership",
+     "f": 156.625,
+     "m": "NFM",
+     "note": ""
+    },
+    {
+     "n": "Ch77 Intership",
+     "f": 156.875,
+     "m": "NFM",
+     "note": ""
+    },
+    {
+     "n": "Ch73 Marine Rescue working",
+     "f": 156.675,
+     "m": "NFM",
+     "note": "Southport East, Mooloolaba; log on/off"
+    },
+    {
+     "n": "Ch82 MR Southport (ship/simplex side)",
+     "f": 157.125,
+     "m": "NFM",
+     "note": "Input of Ch82 repeater"
+    },
+    {
+     "n": "Ch19 repeater Point Danger",
+     "f": 161.55,
+     "m": "NFM",
+     "note": "Receive freq; TX 156.950"
+    },
+    {
+     "n": "Ch20 repeater Tangalooma",
+     "f": 161.6,
+     "m": "NFM",
+     "note": "TX 157.000. unverified site (hobby list)"
+    },
+    {
+     "n": "Ch21 repeater Cape Moreton",
+     "f": 161.65,
+     "m": "NFM",
+     "note": "TX 157.050. Weather. unverified site (hobby list)"
+    },
+    {
+     "n": "Ch22 repeater Noosa",
+     "f": 161.7,
+     "m": "NFM",
+     "note": "TX 157.100. MR Noosa working channel"
+    },
+    {
+     "n": "Ch80 repeater Sunshine Coast / Sandy Strait",
+     "f": 161.625,
+     "m": "NFM",
+     "note": "TX 157.025. unverified site"
+    },
+    {
+     "n": "Ch81 repeater Moreton Bay / coasts",
+     "f": 161.675,
+     "m": "NFM",
+     "note": "TX 157.075. unverified site"
+    },
+    {
+     "n": "Ch82 repeater Stapylton",
+     "f": 161.725,
+     "m": "NFM",
+     "note": "TX 157.125. S Moreton Bay-Gold Coast. unverified site"
+    },
+    {
+     "n": "Ch83 repeater Point Lookout",
+     "f": 161.775,
+     "m": "NFM",
+     "note": "TX 157.175. unverified site"
+    },
+    {
+     "n": "Ch63 (Water Police repeater)",
+     "f": 160.775,
+     "m": "NFM",
+     "note": "unverified: hobby list only; may be unused since GWN"
+    },
+    {
+     "n": "Ch70 DSC (data only)",
+     "f": 156.525,
+     "m": "NFM",
+     "note": "Digital selective calling; no voice"
+    }
+   ]
+  },
+  {
+   "tab": "PMR/UHF",
+   "group": "UHF CB",
+   "items": [
+    {
+     "n": "UHF CB 1",
+     "f": 476.425,
+     "m": "NFM",
+     "note": "Repeater output (input is +750 kHz)"
+    },
+    {
+     "n": "UHF CB 2",
+     "f": 476.45,
+     "m": "NFM",
+     "note": "Repeater output (input is +750 kHz)"
+    },
+    {
+     "n": "UHF CB 3",
+     "f": 476.475,
+     "m": "NFM",
+     "note": "Repeater output (input is +750 kHz)"
+    },
+    {
+     "n": "UHF CB 4",
+     "f": 476.5,
+     "m": "NFM",
+     "note": "Repeater output (input is +750 kHz)"
+    },
+    {
+     "n": "UHF CB 5",
+     "f": 476.525,
+     "m": "NFM",
+     "note": "EMERGENCY ONLY (repeater output / simplex)"
+    },
+    {
+     "n": "UHF CB 6",
+     "f": 476.55,
+     "m": "NFM",
+     "note": "Repeater output (input is +750 kHz)"
+    },
+    {
+     "n": "UHF CB 7",
+     "f": 476.575,
+     "m": "NFM",
+     "note": "Repeater output (input is +750 kHz)"
+    },
+    {
+     "n": "UHF CB 8",
+     "f": 476.6,
+     "m": "NFM",
+     "note": "Repeater output (input is +750 kHz)"
+    },
+    {
+     "n": "UHF CB 9",
+     "f": 476.625,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 10",
+     "f": 476.65,
+     "m": "NFM",
+     "note": "4WD, convoys, national parks (custom)"
+    },
+    {
+     "n": "UHF CB 11",
+     "f": 476.675,
+     "m": "NFM",
+     "note": "Calling channel"
+    },
+    {
+     "n": "UHF CB 12",
+     "f": 476.7,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 13",
+     "f": 476.725,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 14",
+     "f": 476.75,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 15",
+     "f": 476.775,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 16",
+     "f": 476.8,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 17",
+     "f": 476.825,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 18",
+     "f": 476.85,
+     "m": "NFM",
+     "note": "Caravan convoys (custom)"
+    },
+    {
+     "n": "UHF CB 19",
+     "f": 476.875,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 20",
+     "f": 476.9,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 21",
+     "f": 476.925,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 22",
+     "f": 476.95,
+     "m": "NFM",
+     "note": "Telemetry/telecommand only, no voice"
+    },
+    {
+     "n": "UHF CB 23",
+     "f": 476.975,
+     "m": "NFM",
+     "note": "Telemetry/telecommand only, no voice"
+    },
+    {
+     "n": "UHF CB 24",
+     "f": 477.0,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 25",
+     "f": 477.025,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 26",
+     "f": 477.05,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 27",
+     "f": 477.075,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 28",
+     "f": 477.1,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 29",
+     "f": 477.125,
+     "m": "NFM",
+     "note": "Road safety Pacific Motorway (custom)"
+    },
+    {
+     "n": "UHF CB 30",
+     "f": 477.15,
+     "m": "NFM",
+     "note": "UHF CB broadcasts"
+    },
+    {
+     "n": "UHF CB 31",
+     "f": 477.175,
+     "m": "NFM",
+     "note": "Repeater input"
+    },
+    {
+     "n": "UHF CB 32",
+     "f": 477.2,
+     "m": "NFM",
+     "note": "Repeater input"
+    },
+    {
+     "n": "UHF CB 33",
+     "f": 477.225,
+     "m": "NFM",
+     "note": "Repeater input"
+    },
+    {
+     "n": "UHF CB 34",
+     "f": 477.25,
+     "m": "NFM",
+     "note": "Repeater input"
+    },
+    {
+     "n": "UHF CB 35",
+     "f": 477.275,
+     "m": "NFM",
+     "note": "EMERGENCY ONLY (repeater input)"
+    },
+    {
+     "n": "UHF CB 36",
+     "f": 477.3,
+     "m": "NFM",
+     "note": "Repeater input"
+    },
+    {
+     "n": "UHF CB 37",
+     "f": 477.325,
+     "m": "NFM",
+     "note": "Repeater input"
+    },
+    {
+     "n": "UHF CB 38",
+     "f": 477.35,
+     "m": "NFM",
+     "note": "Repeater input"
+    },
+    {
+     "n": "UHF CB 39",
+     "f": 477.375,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 40",
+     "f": 477.4,
+     "m": "NFM",
+     "note": "Road safety / trucks"
+    },
+    {
+     "n": "UHF CB 41",
+     "f": 476.4375,
+     "m": "NFM",
+     "note": "Repeater output (input is +750 kHz)"
+    },
+    {
+     "n": "UHF CB 42",
+     "f": 476.4625,
+     "m": "NFM",
+     "note": "Repeater output (input is +750 kHz)"
+    },
+    {
+     "n": "UHF CB 43",
+     "f": 476.4875,
+     "m": "NFM",
+     "note": "Repeater output (input is +750 kHz)"
+    },
+    {
+     "n": "UHF CB 44",
+     "f": 476.5125,
+     "m": "NFM",
+     "note": "Repeater output (input is +750 kHz)"
+    },
+    {
+     "n": "UHF CB 45",
+     "f": 476.5375,
+     "m": "NFM",
+     "note": "Repeater output (input is +750 kHz)"
+    },
+    {
+     "n": "UHF CB 46",
+     "f": 476.5625,
+     "m": "NFM",
+     "note": "Repeater output (input is +750 kHz)"
+    },
+    {
+     "n": "UHF CB 47",
+     "f": 476.5875,
+     "m": "NFM",
+     "note": "Repeater output (input is +750 kHz)"
+    },
+    {
+     "n": "UHF CB 48",
+     "f": 476.6125,
+     "m": "NFM",
+     "note": "Repeater output (input is +750 kHz)"
+    },
+    {
+     "n": "UHF CB 49",
+     "f": 476.6375,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 50",
+     "f": 476.6625,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 51",
+     "f": 476.6875,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 52",
+     "f": 476.7125,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 53",
+     "f": 476.7375,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 54",
+     "f": 476.7625,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 55",
+     "f": 476.7875,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 56",
+     "f": 476.8125,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 57",
+     "f": 476.8375,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 58",
+     "f": 476.8625,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 59",
+     "f": 476.8875,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 60",
+     "f": 476.9125,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 61",
+     "f": 476.9375,
+     "m": "NFM",
+     "note": "Reserved - do not transmit"
+    },
+    {
+     "n": "UHF CB 62",
+     "f": 476.9625,
+     "m": "NFM",
+     "note": "Reserved - do not transmit"
+    },
+    {
+     "n": "UHF CB 63",
+     "f": 476.9875,
+     "m": "NFM",
+     "note": "Reserved - do not transmit"
+    },
+    {
+     "n": "UHF CB 64",
+     "f": 477.0125,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 65",
+     "f": 477.0375,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 66",
+     "f": 477.0625,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 67",
+     "f": 477.0875,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 68",
+     "f": 477.1125,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 69",
+     "f": 477.1375,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 70",
+     "f": 477.1625,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 71",
+     "f": 477.1875,
+     "m": "NFM",
+     "note": "Repeater input"
+    },
+    {
+     "n": "UHF CB 72",
+     "f": 477.2125,
+     "m": "NFM",
+     "note": "Repeater input"
+    },
+    {
+     "n": "UHF CB 73",
+     "f": 477.2375,
+     "m": "NFM",
+     "note": "Repeater input"
+    },
+    {
+     "n": "UHF CB 74",
+     "f": 477.2625,
+     "m": "NFM",
+     "note": "Repeater input"
+    },
+    {
+     "n": "UHF CB 75",
+     "f": 477.2875,
+     "m": "NFM",
+     "note": "Repeater input"
+    },
+    {
+     "n": "UHF CB 76",
+     "f": 477.3125,
+     "m": "NFM",
+     "note": "Repeater input"
+    },
+    {
+     "n": "UHF CB 77",
+     "f": 477.3375,
+     "m": "NFM",
+     "note": "Repeater input"
+    },
+    {
+     "n": "UHF CB 78",
+     "f": 477.3625,
+     "m": "NFM",
+     "note": "Repeater input"
+    },
+    {
+     "n": "UHF CB 79",
+     "f": 477.3875,
+     "m": "NFM",
+     "note": "General simplex"
+    },
+    {
+     "n": "UHF CB 80",
+     "f": 477.4125,
+     "m": "NFM",
+     "note": "General simplex"
+    }
+   ]
+  },
+  {
+   "tab": "PMR/UHF",
+   "group": "PMR & LMR",
+   "items": [
+    {
+     "n": "LIPD 433 example low",
+     "f": 433.075,
+     "m": "NFM",
+     "note": "LIPD class licence band 433.05-434.79 MHz, 25 mW EIRP. Example spot, not an official channel. EU PMR446 does not apply in Australia"
+    },
+    {
+     "n": "LIPD 433 example mid",
+     "f": 433.5,
+     "m": "NFM",
+     "note": "LIPD class licence band 433.05-434.79 MHz, 25 mW EIRP. Example spot, not an official channel. EU PMR446 does not apply in Australia"
+    },
+    {
+     "n": "LIPD 433.92 remotes/sensors",
+     "f": 433.92,
+     "m": "NFM",
+     "note": "LIPD class licence band 433.05-434.79 MHz, 25 mW EIRP. Example spot, not an official channel. EU PMR446 does not apply in Australia"
+    },
+    {
+     "n": "LIPD 433 example high",
+     "f": 434.775,
+     "m": "NFM",
+     "note": "LIPD class licence band 433.05-434.79 MHz, 25 mW EIRP. Example spot, not an official channel. EU PMR446 does not apply in Australia"
+    }
+   ]
+  },
+  {
+   "tab": "Amateur",
+   "group": "Amateur VHF/UHF",
+   "items": [
+    {
+     "n": "VK4RCC Moorina",
+     "f": 146.625,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -0.6 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RMC Mt Coot-tha",
+     "f": 146.65,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -0.6 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RGC Springbrook",
+     "f": 146.7,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -0.6 MHz; CTCSS 123"
+    },
+    {
+     "n": "VK4RKP Mt Crosby",
+     "f": 146.725,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -0.6 MHz; no tone listed"
+    },
+    {
+     "n": "VK4RSL Noosa Heads",
+     "f": 146.825,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -0.6 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RSC Wilkes Knob",
+     "f": 146.85,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -0.6 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RDB Mt Cotton",
+     "f": 146.875,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -0.6 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RAI The Knobby",
+     "f": 146.9,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -0.6 MHz; no tone listed"
+    },
+    {
+     "n": "VK4RRC Wamuran",
+     "f": 146.925,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -0.6 MHz; no tone listed"
+    },
+    {
+     "n": "VK4RBQ Mt Coot-tha",
+     "f": 146.95,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -0.6 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RSN Black Mtn (Sunshine Coast)",
+     "f": 146.975,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -0.6 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RBN Mt Glorious",
+     "f": 147.0,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -0.6 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RNX Wilkes Knob",
+     "f": 147.05,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset +0.6 MHz; CTCSS 123"
+    },
+    {
+     "n": "VK4RAX Mt Cotton",
+     "f": 147.075,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset +0.6 MHz; no tone listed"
+    },
+    {
+     "n": "VK4RAG Black Mtn WICEN",
+     "f": 147.15,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset +0.6 MHz; no tone listed; WICEN page says repairs scheduled"
+    },
+    {
+     "n": "VK4RWM North Ipswich",
+     "f": 147.175,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset +0.6 MHz; no tone listed"
+    },
+    {
+     "n": "VK4RBT Wongawallan",
+     "f": 147.2,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -0.6 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RGX Springbrook",
+     "f": 147.225,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset +0.6 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RXZ Bli Bli",
+     "f": 147.275,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset +0.6 MHz; no tone listed"
+    },
+    {
+     "n": "VK4RVR The Knobby",
+     "f": 147.375,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset +0.6 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RLB Woodridge",
+     "f": 147.625,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -0.6 MHz; no tone listed"
+    },
+    {
+     "n": "VK4RZD Mt Perseverance",
+     "f": 147.7,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -0.6 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RKC Ocean View",
+     "f": 147.9,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -0.6 MHz; no tone listed"
+    },
+    {
+     "n": "VK4RBA Rochedale",
+     "f": 147.925,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -0.6 MHz; CTCSS 123"
+    },
+    {
+     "n": "VK4RBR Mt Gravatt",
+     "f": 147.95,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -0.6 MHz; no tone listed"
+    },
+    {
+     "n": "VK4RZD Mt Perseverance",
+     "f": 438.05,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -5 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RSC Wilkes Knob",
+     "f": 438.075,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -5 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RZA Springbrook",
+     "f": 438.1,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -5 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RZC Maleny",
+     "f": 438.125,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -5 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RSL Noosa Heads",
+     "f": 438.175,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -5 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RZB Mt Coot-tha",
+     "f": 438.2,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -7 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RBR Mt Gravatt",
+     "f": 438.275,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -7 MHz; no tone listed"
+    },
+    {
+     "n": "VK4RRC Wamuran",
+     "f": 438.325,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -5 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RWM North Ipswich",
+     "f": 438.375,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -5 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RBX The Knobby",
+     "f": 438.425,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -5 MHz; CTCSS 123"
+    },
+    {
+     "n": "VK4RDB Mt Cotton",
+     "f": 438.45,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -7 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RSS Ocean View",
+     "f": 438.575,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -5 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RGC Springbrook",
+     "f": 438.6,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -7 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RAG Black Mtn WICEN",
+     "f": 438.625,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -5 MHz; no tone listed; WICEN page says repairs scheduled"
+    },
+    {
+     "n": "VK4RLB Woodridge",
+     "f": 438.75,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -5 MHz; no tone listed"
+    },
+    {
+     "n": "VK4RAI The Knobby",
+     "f": 439.325,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -5 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RBT Wongawallan",
+     "f": 439.825,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -5 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RXZ Bli Bli",
+     "f": 439.9,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -5 MHz; no tone listed"
+    },
+    {
+     "n": "VK4RWM North Ipswich",
+     "f": 439.925,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -5 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RBA Rochedale",
+     "f": 439.95,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -5 MHz; CTCSS 123"
+    },
+    {
+     "n": "VK4RMC Mt Coot-tha",
+     "f": 439.975,
+     "m": "NFM",
+     "note": "WIA directory Jul 2026; offset -5 MHz; CTCSS 91.5"
+    },
+    {
+     "n": "VK4RZD Mt Perseverance 147.100",
+     "f": 147.1,
+     "m": "NFM",
+     "note": "Brisbane WICEN page; not in WIA extract - unverified"
+    },
+    {
+     "n": "2m FM national calling",
+     "f": 146.5,
+     "m": "NFM",
+     "note": "unverified: standard band plan, not checked in a fetched source"
+    },
+    {
+     "n": "70cm FM national calling",
+     "f": 439.0,
+     "m": "NFM",
+     "note": "Brisbane WICEN frequency page"
+    },
+    {
+     "n": "WICEN national simplex",
+     "f": 438.95,
+     "m": "NFM",
+     "note": "Brisbane WICEN frequency page"
+    }
+   ]
+  },
+  {
+   "tab": "Emergency",
+   "group": "Emergency common (air)",
+   "items": [
+    {
+     "n": "Air Guard 121.5",
+     "f": 121.5,
+     "m": "AM",
+     "note": "AM distress"
+    }
+   ]
+  },
+  {
+   "tab": "Emergency",
+   "group": "Emergency Services VHF/UHF",
+   "items": [
+    {
+     "n": "Marine Ch16 Distress",
+     "f": 156.8,
+     "m": "NFM",
+     "note": ""
+    },
+    {
+     "n": "UHF CB 5 Emergency",
+     "f": 476.525,
+     "m": "NFM",
+     "note": "Repeater output / simplex"
+    },
+    {
+     "n": "UHF CB 35 Emergency input",
+     "f": 477.275,
+     "m": "NFM",
+     "note": ""
+    },
+    {
+     "n": "SES 11 UHF portable repeater",
+     "f": 466.725,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. CTCSS 107.2"
+    },
+    {
+     "n": "SES 12 UHF portable repeater",
+     "f": 467.0,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. CTCSS 107.2"
+    },
+    {
+     "n": "Rural Fire VHF 001 portable/simplex",
+     "f": 78.85,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. CTCSS 118.8"
+    },
+    {
+     "n": "Rural Fire VHF 002 portable/simplex",
+     "f": 78.7,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. CTCSS 136.5"
+    },
+    {
+     "n": "Rural Fire VHF 003 portable/simplex",
+     "f": 78.1,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. CTCSS 136.5"
+    },
+    {
+     "n": "Rural Fire VHF 004 portable/simplex",
+     "f": 78.0875,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. CTCSS 136.5"
+    },
+    {
+     "n": "Rural Fire VHF 005 portable/simplex",
+     "f": 78.025,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. CTCSS 136.5"
+    },
+    {
+     "n": "Rural Fire VHF 006 portable/simplex",
+     "f": 77.75,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. CTCSS 136.5"
+    },
+    {
+     "n": "Rural Fire VHF 007 portable/simplex",
+     "f": 77.725,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. CTCSS 136.5"
+    },
+    {
+     "n": "Rural Fire VHF 008 portable/simplex",
+     "f": 77.55,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. CTCSS 136.5"
+    },
+    {
+     "n": "Rural Fire VHF 009 portable/simplex",
+     "f": 77.525,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. CTCSS 136.5"
+    },
+    {
+     "n": "Rural Fire VHF 010 incident command",
+     "f": 79.95,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. CTCSS 118.8"
+    },
+    {
+     "n": "Rural Fire VHF 011 fireground",
+     "f": 79.875,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. CTCSS 118.8"
+    },
+    {
+     "n": "Rural Fire VHF 012 fireground",
+     "f": 76.4375,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. CTCSS 127.3"
+    },
+    {
+     "n": "Rural Fire VHF 013 fireground",
+     "f": 79.85,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. CTCSS 118.8"
+    },
+    {
+     "n": "Rural Fire VHF 014 fireground",
+     "f": 79.8125,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. CTCSS 127.3"
+    },
+    {
+     "n": "Rural Fire VHF 015 fireground",
+     "f": 77.3125,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. CTCSS 118.8"
+    },
+    {
+     "n": "Rural Fire VHF 016 fireground",
+     "f": 76.4875,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. CTCSS 127.3"
+    },
+    {
+     "n": "Rural Fire VHF 017 fireground",
+     "f": 77.2875,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. CTCSS 118.8"
+    },
+    {
+     "n": "Rural Fire VHF 018 fireground",
+     "f": 76.7,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. CTCSS 127.3"
+    },
+    {
+     "n": "Rural Fire VHF 019 fireground",
+     "f": 77.2375,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. CTCSS 118.8"
+    },
+    {
+     "n": "Rural Fire VHF 020 fireground",
+     "f": 76.975,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. CTCSS 127.3"
+    },
+    {
+     "n": "Rural Fire VHF 021 fireground",
+     "f": 77.125,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. CTCSS 118.8"
+    },
+    {
+     "n": "Rural Fire VHF 022 fireground",
+     "f": 79.9125,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. CTCSS 127.3"
+    },
+    {
+     "n": "Rural Fire VHF 098 common incident",
+     "f": 79.8875,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. No tone"
+    },
+    {
+     "n": "Rural Fire VHF 099 common fireground",
+     "f": 79.9875,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. No tone"
+    },
+    {
+     "n": "Rural Fire VHF 297 simplex",
+     "f": 79.9,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. No tone"
+    },
+    {
+     "n": "Rural Fire district repeater 77.5125",
+     "f": 77.5125,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 041/118.8"
+    },
+    {
+     "n": "Rural Fire district repeater 77.6625",
+     "f": 77.6625,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 043/118.8, 066/127.3"
+    },
+    {
+     "n": "Rural Fire district repeater 77.675",
+     "f": 77.675,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 023/118.8, 054/127.3"
+    },
+    {
+     "n": "Rural Fire district repeater 77.7",
+     "f": 77.7,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 024/127.3, 053/118.8"
+    },
+    {
+     "n": "Rural Fire district repeater 77.7375",
+     "f": 77.7375,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 025/118.8, 062/127.3"
+    },
+    {
+     "n": "Rural Fire district repeater 77.7625",
+     "f": 77.7625,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 039/118.8"
+    },
+    {
+     "n": "Rural Fire district repeater 77.775",
+     "f": 77.775,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 057/118.8, 072/127.3"
+    },
+    {
+     "n": "Rural Fire district repeater 77.7875",
+     "f": 77.7875,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 033/118.8"
+    },
+    {
+     "n": "Rural Fire district repeater 77.925",
+     "f": 77.925,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 031/118.8"
+    },
+    {
+     "n": "Rural Fire district repeater 77.9375",
+     "f": 77.9375,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 051/118.8, 068/127.3"
+    },
+    {
+     "n": "Rural Fire district repeater 77.95",
+     "f": 77.95,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 058/127.3, 071/118.8"
+    },
+    {
+     "n": "Rural Fire district repeater 77.9625",
+     "f": 77.9625,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 059/118.8"
+    },
+    {
+     "n": "Rural Fire district repeater 78.125",
+     "f": 78.125,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 052/127.3, 067/118.8"
+    },
+    {
+     "n": "Rural Fire district repeater 78.1625",
+     "f": 78.1625,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 050/127.3, 069/118.8"
+    },
+    {
+     "n": "Rural Fire district repeater 78.3375",
+     "f": 78.3375,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 060/127.3"
+    },
+    {
+     "n": "Rural Fire district repeater 78.375",
+     "f": 78.375,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 027/118.8, 048/127.3"
+    },
+    {
+     "n": "Rural Fire district repeater 78.475",
+     "f": 78.475,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 030/127.3, 045/118.8"
+    },
+    {
+     "n": "Rural Fire district repeater 78.4875",
+     "f": 78.4875,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 049/118.8, 070/127.3"
+    },
+    {
+     "n": "Rural Fire district repeater 78.5",
+     "f": 78.5,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 028/127.3, 047/118.8"
+    },
+    {
+     "n": "Rural Fire district repeater 78.5125",
+     "f": 78.5125,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 073/118.8"
+    },
+    {
+     "n": "Rural Fire district repeater 78.5625",
+     "f": 78.5625,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 029/118.8, 046/127.3"
+    },
+    {
+     "n": "Rural Fire district repeater 78.65",
+     "f": 78.65,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 026/127.3, 061/118.8"
+    },
+    {
+     "n": "Rural Fire district repeater 78.6625",
+     "f": 78.6625,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 035/118.8, 056/127.3"
+    },
+    {
+     "n": "Rural Fire district repeater 78.8",
+     "f": 78.8,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 044/127.3, 065/118.8"
+    },
+    {
+     "n": "Rural Fire district repeater 78.8375",
+     "f": 78.8375,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 074/127.3"
+    },
+    {
+     "n": "Rural Fire district repeater 79.0875",
+     "f": 79.0875,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 040/127.3, 064/127.3"
+    },
+    {
+     "n": "Rural Fire district repeater 79.35",
+     "f": 79.35,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 036/127.3, 055/118.8"
+    },
+    {
+     "n": "Rural Fire district repeater 79.3625",
+     "f": 79.3625,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 034/127.3"
+    },
+    {
+     "n": "Rural Fire district repeater 79.4",
+     "f": 79.4,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 037/118.8"
+    },
+    {
+     "n": "Rural Fire district repeater 79.625",
+     "f": 79.625,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 038/127.3"
+    },
+    {
+     "n": "Rural Fire district repeater 79.7125",
+     "f": 79.7125,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 032/127.3"
+    },
+    {
+     "n": "Rural Fire district repeater 79.725",
+     "f": 79.725,
+     "m": "NFM",
+     "note": "unverified: RadioReference listing last updated Jan 2021; may be disused. District not identified. Channel/CTCSS: 042/127.3, 063/118.8"
+    }
+   ]
+  },
+  {
+   "tab": "Marine",
+   "group": "Beachmere and Bribie marine",
+   "items": [
+    {
+     "n": "VHF 16 distress and calling",
+     "f": 156.8,
+     "m": "NFM",
+     "note": "Monitored by Bribie rescue"
+    },
+    {
+     "n": "VHF 21 rescue group",
+     "f": 161.65,
+     "m": "NFM",
+     "note": "Repeater output"
+    },
+    {
+     "n": "VHF 63 rescue",
+     "f": 160.775,
+     "m": "NFM",
+     "note": "Monitored by Bribie rescue"
+    },
+    {
+     "n": "VHF 67 distress supplementary",
+     "f": 156.375,
+     "m": "NFM",
+     "note": "Monitored by Bribie rescue"
+    },
+    {
+     "n": "VHF 72 ship to ship",
+     "f": 156.625,
+     "m": "NFM",
+     "note": "Monitored by Bribie rescue"
+    },
+    {
+     "n": "VHF 73 rescue working",
+     "f": 156.675,
+     "m": "NFM",
+     "note": "Bribie, Redcliffe, Caloundra"
+    },
+    {
+     "n": "VHF 81 rescue repeater",
+     "f": 161.675,
+     "m": "NFM",
+     "note": "Repeater output"
+    }
+   ]
+  },
+  {
+   "tab": "Air",
+   "group": "Air near Beachmere",
+   "items": [
+    {
+     "n": "Caboolture CTAF",
+     "f": 125.85,
+     "m": "AM",
+     "note": ""
+    },
+    {
+     "n": "Redcliffe CTAF",
+     "f": 127.15,
+     "m": "AM",
+     "note": ""
+    },
+    {
+     "n": "Caboolture gliding 122.5",
+     "f": 122.5,
+     "m": "AM",
+     "note": ""
+    },
+    {
+     "n": "Caboolture gliding 122.7",
+     "f": 122.7,
+     "m": "AM",
+     "note": ""
+    },
+    {
+     "n": "Caboolture gliding 122.9",
+     "f": 122.9,
+     "m": "AM",
+     "note": ""
+    },
+    {
+     "n": "Emergency guard",
+     "f": 121.5,
+     "m": "AM",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "tab": "Amateur",
+   "group": "Amateur near Beachmere and Sunshine Coast",
+   "items": [
+    {
+     "n": "VK4RCC Moorina",
+     "f": 146.625,
+     "m": "NFM",
+     "note": "Caboolture club; Tuesday net 7:30 pm"
+    },
+    {
+     "n": "VK4RRC Wamuran 2m",
+     "f": 146.925,
+     "m": "NFM",
+     "note": ""
+    },
+    {
+     "n": "VK4RRC Wamuran 70cm",
+     "f": 438.325,
+     "m": "NFM",
+     "note": ""
+    },
+    {
+     "n": "VK4RSC Maleny 6m",
+     "f": 53.7,
+     "m": "NFM",
+     "note": ""
+    },
+    {
+     "n": "VK4RSC Maleny 2m",
+     "f": 146.85,
+     "m": "NFM",
+     "note": "91.5 Hz tone, linked"
+    },
+    {
+     "n": "VK4RSL Noosa 2m",
+     "f": 146.825,
+     "m": "NFM",
+     "note": "91.5 Hz tone, linked"
+    },
+    {
+     "n": "VK4RSN Cooroy 2m",
+     "f": 146.975,
+     "m": "NFM",
+     "note": "91.5 Hz tone, linked"
+    },
+    {
+     "n": "VK4RSC Maleny 23cm",
+     "f": 1273.3,
+     "m": "NFM",
+     "note": ""
+    },
+    {
+     "n": "VK4RBR Brisbane 2m",
+     "f": 147.35,
+     "m": "NFM",
+     "note": "Club page: off air until late 2026"
+    },
+    {
+     "n": "VK4RBR Brisbane 6m",
+     "f": 53.975,
+     "m": "NFM",
+     "note": "Club page: off air until late 2026"
+    },
+    {
+     "n": "Rochedale parrot repeater",
+     "f": 145.225,
+     "m": "NFM",
+     "note": "Records and replays"
+    },
+    {
+     "n": "APRS packet 2m",
+     "f": 145.175,
+     "m": "NFM",
+     "note": "Use the APRS decoder"
+    },
+    {
+     "n": "APRS VK4RSR Nambour 70cm",
+     "f": 439.1,
+     "m": "NFM",
+     "note": "Use the APRS decoder"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "QPS, QAS, QFD and SES talkgroups on the Government Wireless Network are P25 Phase II digital and listed as encrypted; police cannot be heard, and none of GWN can be received by an analogue app.",
+  "No pager or land mobile frequencies are listed: none could be verified.",
+  "Marine repeater entries give the receive (repeater output) frequency."
+ ]
+}
